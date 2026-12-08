@@ -1,0 +1,77 @@
+/* Páginas de recompensa: um passo por vez, Mac ou Windows, copiar e mandar o link para o computador. */
+(() => {
+  const raiz = document.documentElement;
+  const chave = `recompensa:${raiz.dataset.pagina}`;
+  const estado = (() => { try { return JSON.parse(localStorage.getItem(chave)) || {}; } catch { return {}; } })();
+  const guardar = () => { try { localStorage.setItem(chave, JSON.stringify(estado)); } catch { /* navegador sem memória: só não lembra */ } };
+  const todos = (s) => [...document.querySelectorAll(s)];
+
+  const copiar = async (texto) => {
+    try { await navigator.clipboard.writeText(texto); return true; } catch { /* navegador de dentro do Instagram */ }
+    const t = document.createElement('textarea');
+    t.value = texto; t.readOnly = true; t.style.cssText = 'position:fixed;top:0;opacity:0;font-size:16px';
+    document.body.append(t); t.select(); t.setSelectionRange(0, texto.length);
+    let ok = false;
+    try { ok = document.execCommand('copy'); } catch { ok = false; }
+    t.remove();
+    return ok;
+  };
+  const avisar = (b, texto) => {
+    b.dataset.texto ??= b.textContent;
+    b.textContent = texto; b.classList.add('ok');
+    clearTimeout(b.relogio);
+    b.relogio = setTimeout(() => { b.textContent = b.dataset.texto; b.classList.remove('ok'); }, 1800);
+  };
+
+  // Mac ou Windows
+  const NOMES = { mac: 'Mac', windows: 'Windows' };
+  const trocar = document.querySelector('.trocar');
+  const usar = (so) => {
+    raiz.dataset.so = so;
+    trocar.innerHTML = `${NOMES[so]}<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="M3 8h17l-5-5M21 16H4l5 5"/></svg>`;
+    trocar.setAttribute('aria-label', `Instruções para ${NOMES[so]}. Trocar para ${NOMES[so === 'mac' ? 'windows' : 'mac']}`);
+  };
+  const escolher = (so) => { estado.so = so; guardar(); usar(so); };
+  usar(estado.so || (/windows/i.test(navigator.userAgent) ? 'windows' : 'mac'));
+  trocar.addEventListener('click', () => escolher(raiz.dataset.so === 'mac' ? 'windows' : 'mac'));
+  todos('[data-comecar]').forEach((b) => b.addEventListener('click', () => escolher(b.dataset.comecar)));
+
+  // um passo por vez: a tela é o #endereço, então o "voltar" do navegador funciona
+  const telas = todos('.tela');
+  const mostrar = (id, mover) => {
+    const i = Math.max(0, telas.findIndex((t) => t.id === id));
+    const tela = telas[i];
+    telas.forEach((t) => t.classList.toggle('atual', t === tela));
+    raiz.dataset.tela = tela.id;
+    estado.foi = Math.max(estado.foi || 0, i);
+    if (i) estado.tela = tela.id;
+    guardar();
+    todos('.trilha a').forEach((a, n) => {
+      a.classList.toggle('feito', n + 1 < estado.foi);
+      if (n + 1 === i) a.setAttribute('aria-current', 'step'); else a.removeAttribute('aria-current');
+    });
+    scrollTo(0, 0);
+    if (mover) tela.querySelector('h1, h2').focus({ preventScroll: true });
+  };
+  const pedida = () => location.hash.slice(1);
+  addEventListener('hashchange', () => mostrar(pedida(), true));
+  history.scrollRestoration = 'manual';
+  // quem fechou a página no meio volta direto para o passo em que estava
+  if (!pedida() && telas.some((t) => t.id === estado.tela)) history.replaceState(null, '', `#${estado.tela}`);
+  mostrar(pedida(), false);
+  addEventListener('load', () => scrollTo(0, 0));
+
+  todos('.copia').forEach((c) => {
+    const b = c.querySelector('button');
+    b.addEventListener('click', async () => avisar(b, (await copiar(c.querySelector('pre').textContent.trim())) ? 'Copiado' : 'Segura e copia'));
+  });
+
+  const enviar = document.querySelector('[data-enviar]');
+  enviar?.addEventListener('click', async () => {
+    const url = location.origin + location.pathname;
+    if (navigator.share) {
+      try { await navigator.share({ title: document.title, url }); return; } catch (e) { if (e.name === 'AbortError') return; }
+    }
+    avisar(enviar, (await copiar(url)) ? 'Link copiado' : url);
+  });
+})();
