@@ -28,26 +28,29 @@
   const trocar = document.querySelector('.trocar');
   const usar = (so) => {
     raiz.dataset.so = so;
+    if (!trocar) return;
     trocar.innerHTML = `${NOMES[so]}<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="M3 8h17l-5-5M21 16H4l5 5"/></svg>`;
     trocar.setAttribute('aria-label', `Instruções para ${NOMES[so]}. Trocar para ${NOMES[so === 'mac' ? 'windows' : 'mac']}`);
   };
   const escolher = (so) => { estado.so = so; guardar(); usar(so); };
   usar(estado.so || (/windows/i.test(navigator.userAgent) ? 'windows' : 'mac'));
-  trocar.addEventListener('click', () => escolher(raiz.dataset.so === 'mac' ? 'windows' : 'mac'));
+  trocar?.addEventListener('click', () => escolher(raiz.dataset.so === 'mac' ? 'windows' : 'mac'));
   todos('[data-comecar]').forEach((b) => b.addEventListener('click', () => escolher(b.dataset.comecar)));
 
   // um passo por vez: a tela é o #endereço, então o "voltar" do navegador funciona
   const telas = todos('.tela');
+  const lista = raiz.dataset.modo === 'lista'; // itens independentes: marca só os que a pessoa abriu
   const mostrar = (id, mover) => {
     const i = Math.max(0, telas.findIndex((t) => t.id === id));
     const tela = telas[i];
     telas.forEach((t) => t.classList.toggle('atual', t === tela));
     raiz.dataset.tela = tela.id;
     estado.foi = Math.max(estado.foi || 0, i);
+    estado.vistos = [...new Set([...(estado.vistos || []), i])];
     if (i) estado.tela = tela.id;
     guardar();
     todos('.trilha a').forEach((a, n) => {
-      a.classList.toggle('feito', n + 1 < estado.foi);
+      a.classList.toggle('feito', lista ? n + 1 !== i && estado.vistos.includes(n + 1) : n + 1 < estado.foi);
       if (n + 1 === i) a.setAttribute('aria-current', 'step'); else a.removeAttribute('aria-current');
     });
     scrollTo(0, 0);
@@ -57,7 +60,7 @@
   addEventListener('hashchange', () => mostrar(pedida(), true));
   history.scrollRestoration = 'manual';
   // quem fechou a página no meio volta direto para o passo em que estava
-  if (!pedida() && telas.some((t) => t.id === estado.tela)) history.replaceState(null, '', `#${estado.tela}`);
+  if (!lista && !pedida() && telas.some((t) => t.id === estado.tela)) history.replaceState(null, '', `#${estado.tela}`);
   mostrar(pedida(), false);
   addEventListener('load', () => scrollTo(0, 0));
 

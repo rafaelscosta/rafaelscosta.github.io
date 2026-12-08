@@ -69,6 +69,20 @@ h1:focus, h2:focus { outline: none }
 .comecar { display: grid; gap: 14px; justify-items: center; width: 100%; margin-top: 18px }
 .comecar > div { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; width: min(100%, 420px) }
 .comecar .botao { min-height: 58px; font-size: 25px }
+@keyframes acende { 0%, 14%, 100% { fill: #181612 } 4% { fill: #E8C277 } }
+@keyframes acende-icone { 0%, 14%, 100% { fill: #C79A3B } 4% { fill: #181612 } }
+.desenho .pg path { fill: #181612; stroke: #C79A3B; stroke-width: 1.2; animation: acende 6s linear infinite; animation-delay: inherit }
+.desenho .pg .ic { fill: #C79A3B; fill-rule: evenodd; stroke: none; animation-name: acende-icone }
+.comecar > .um { grid-template-columns: 1fr }
+.abertura .precisa { margin-top: 6px; color: var(--apagado); font-size: 17px }
+.precisa a { display: inline-block; padding: 8px 0 }
+/* lista: a pessoa escolhe por onde começar */
+.itens { display: grid; width: min(100%, 640px); margin-top: 18px; text-align: left; border-top: 1px solid var(--filete) }
+.itens a { display: grid; grid-template-columns: 36px minmax(0, 1fr); gap: 2px 14px; padding: 16px 0; color: var(--texto); text-decoration: none; border-bottom: 1px solid var(--filete) }
+.itens span { grid-row: span 2; display: grid; place-items: center; width: 36px; height: 36px; color: var(--latao-claro); border: 1px solid var(--filete); font: 500 16px/1 var(--f-mono) }
+.itens b { font-size: 22px; line-height: 1.25 } .itens em, .passo h2 em { font-style: normal; color: var(--latao-claro) }
+.itens small { font-size: 18px; line-height: 1.4 }
+.itens a:hover b { color: var(--latao-claro) }
 /* no celular o principal é mandar a página para o computador */
 @media (max-width: 700px), (pointer: coarse) { .comecar .botao { min-height: 48px; font-size: 20px; color: var(--latao-claro); background: none; border-color: rgba(199,154,59,.55) } }
 
