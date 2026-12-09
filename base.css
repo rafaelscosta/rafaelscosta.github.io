@@ -45,8 +45,8 @@ html:not([data-tela^="passo"]) .trilha, html:not([data-tela^="passo"]) .trocar, 
 .js .tela { display: none }
 .js .tela.atual { display: grid }
 html:not(.js) .tela { display: grid }
-.js [data-para] { display: none }
-.js[data-so="mac"] [data-para="mac"], .js[data-so="windows"] [data-para="windows"] { display: revert }
+/* cada instrução aparece só para quem escolheu aquele lugar: computador vale para Mac e Windows, não para o celular */
+.js:not([data-so="mac"]) [data-para="mac"], .js:not([data-so="windows"]) [data-para="windows"], .js:not([data-so="celular"]) [data-para="celular"], .js[data-so="celular"] [data-para="computador"] { display: none }
 html:not(.js) [data-para]::before { content: attr(data-para); display: block; font: 600 12px/2 var(--f-mono); text-transform: uppercase; color: var(--latao) }
 h1:focus, h2:focus { outline: none }
 
@@ -58,6 +58,7 @@ h1:focus, h2:focus { outline: none }
 
 .enviar { display: none; gap: 14px; width: 100%; padding: 20px; margin-top: 10px; background: var(--carvao); border: 1px solid var(--filete); border-image: var(--moldura) 10 / 9px stretch }
 .enviar p { color: var(--marfim); font-weight: 500 }
+.enviar small { margin-top: -6px; color: var(--apagado); font-size: 17px; line-height: 1.4 }
 @media (max-width: 700px), (pointer: coarse) { .enviar { display: grid } }
 
 .botao { display: inline-flex; align-items: center; justify-content: center; min-height: 48px; padding: 2px 20px 0; text-decoration: none; text-align: center;
@@ -74,6 +75,7 @@ h1:focus, h2:focus { outline: none }
 .desenho .pg path { fill: #181612; stroke: #C79A3B; stroke-width: 1.2; animation: acende 6s linear infinite; animation-delay: inherit }
 .desenho .pg .ic { fill: #C79A3B; fill-rule: evenodd; stroke: none; animation-name: acende-icone }
 .comecar > .um { grid-template-columns: 1fr }
+.comecar > .tres { grid-template-columns: repeat(3, 1fr); width: min(100%, 560px) }
 .abertura .precisa { margin-top: 6px; color: var(--apagado); font-size: 17px }
 .precisa a { display: inline-block; padding: 8px 0 }
 /* lista: a pessoa escolhe por onde começar */
@@ -84,7 +86,11 @@ h1:focus, h2:focus { outline: none }
 .itens small { font-size: 18px; line-height: 1.4 }
 .itens a:hover b { color: var(--latao-claro) }
 /* no celular o principal é mandar a página para o computador */
-@media (max-width: 700px), (pointer: coarse) { .comecar .botao { min-height: 48px; font-size: 20px; color: var(--latao-claro); background: none; border-color: rgba(199,154,59,.55) } }
+@media (max-width: 700px), (pointer: coarse) {
+  .comecar .botao { min-height: 48px; font-size: 20px; color: var(--latao-claro); background: none; border-color: rgba(199,154,59,.55) }
+  /* quando dá para fazer no celular, o principal passa a ser começar ali mesmo */
+  .comecar [data-comecar="celular"] { color: var(--preto); background: var(--latao); border-color: var(--latao) }
+}
 
 .passo { gap: 36px; padding: 40px 0 72px }
 .passo > header { display: grid; gap: 12px; justify-items: start }

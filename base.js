@@ -1,4 +1,4 @@
-/* Páginas de recompensa: um passo por vez, Mac ou Windows, copiar e mandar o link para o computador. */
+/* Páginas de recompensa: um passo por vez, Mac, Windows ou celular, copiar e mandar o link para o computador. */
 (() => {
   const raiz = document.documentElement;
   const chave = `recompensa:${raiz.dataset.pagina}`;
@@ -23,18 +23,22 @@
     b.relogio = setTimeout(() => { b.textContent = b.dataset.texto; b.classList.remove('ok'); }, 1800);
   };
 
-  // Mac ou Windows
-  const NOMES = { mac: 'Mac', windows: 'Windows' };
+  // onde a pessoa vai fazer: Mac, Windows (ou o computador, quando não muda) e o celular, quando dá
+  const NOMES = { mac: 'Mac', windows: 'Windows', computador: 'Computador', celular: 'Celular' };
+  const opcoes = (raiz.dataset.opcoes || 'mac windows').split(' ');
+  const proxima = (so) => opcoes[(opcoes.indexOf(so) + 1) % opcoes.length];
   const trocar = document.querySelector('.trocar');
   const usar = (so) => {
     raiz.dataset.so = so;
     if (!trocar) return;
     trocar.innerHTML = `${NOMES[so]}<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="M3 8h17l-5-5M21 16H4l5 5"/></svg>`;
-    trocar.setAttribute('aria-label', `Instruções para ${NOMES[so]}. Trocar para ${NOMES[so === 'mac' ? 'windows' : 'mac']}`);
+    trocar.setAttribute('aria-label', `Instruções para ${NOMES[so]}. Trocar para ${NOMES[proxima(so)]}`);
   };
   const escolher = (so) => { estado.so = so; guardar(); usar(so); };
-  usar(estado.so || (/windows/i.test(navigator.userAgent) ? 'windows' : 'mac'));
-  trocar?.addEventListener('click', () => escolher(raiz.dataset.so === 'mac' ? 'windows' : 'mac'));
+  const ua = navigator.userAgent;
+  const padrao = opcoes.includes('celular') && /iPhone|iPad|Android|Mobile/i.test(ua) ? 'celular' : opcoes.includes('windows') && /windows/i.test(ua) ? 'windows' : opcoes[0];
+  usar(opcoes.includes(estado.so) ? estado.so : padrao);
+  trocar?.addEventListener('click', () => escolher(proxima(raiz.dataset.so)));
   todos('[data-comecar]').forEach((b) => b.addEventListener('click', () => escolher(b.dataset.comecar)));
 
   // um passo por vez: a tela é o #endereço, então o "voltar" do navegador funciona
