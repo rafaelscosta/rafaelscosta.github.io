@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="pt-BR" data-pagina="brecha" data-modo="passos">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Acha as brechas do seu app</title>
+<meta name="description" content="O Grim Prompter lê o seu código do jeito que um hacker leria e mostra onde está cada risco. São 3 passos, é só copiar e colar.">
+<meta name="theme-color" content="#090908">
+<meta property="og:title" content="Acha as brechas do seu app">
+<meta property="og:description" content="O Grim Prompter lê o seu código do jeito que um hacker leria e mostra onde está cada risco. São 3 passos, é só copiar e colar.">
+<script>document.documentElement.classList.add('js')</script>
+<link rel="icon" href="../marca.svg">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Semi+Condensed:wght@400;500;600&family=Bebas+Neue&family=JetBrains+Mono:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="../base.css">
+</head>
+<body>
+<div class="topo"><div class="folha">
+<a class="nome" href="#inicio" aria-label="Sistema DELEGA, voltar ao início"><svg viewBox="0 0 42 42" fill="#C79A3B" aria-hidden="true"><path d="M7 0H42V42H35V7H7Z"/><path d="M29 14.5H8.6L3.8 19.8H13.8L16 22L1 37.7V41H7.2L20 27.8L22.5 29V38.8L29 33.2Z"/></svg><span>SISTEMA <em>DELEGA</em></span></a>
+<nav class="trilha" aria-label="Passos"><a href="#passo-1" aria-label="Passo 1">1</a><a href="#passo-2" aria-label="Passo 2">2</a><a href="#passo-3" aria-label="Passo 3">3</a></nav>
+<a class="perfil" href="https://instagram.com/orafaelscosta">@orafaelscosta</a>
+</div></div>
+<main class="folha">
+<section class="tela abertura" id="inicio">
+<svg class="desenho" viewBox="0 0 400 262" aria-hidden="true"><g transform="translate(200.0 33.0) rotate(0.0) scale(1.2)"><g class="pg" style="animation-delay:-6.00s"><path d="M-14-19h28v38h-28z"/><path class="ic" transform="rotate(0.0)" d="M-2-8a6 6 0 1 0 3.2 11L6 8l2-2-4.8-4.8A6 6 0 0 0-2-8zm0 3a3 3 0 1 1 0 6 3 3 0 0 1 0-6z"/></g></g><g transform="translate(313.1 61.7) rotate(0.0) scale(1.2)"><g class="pg" style="animation-delay:-5.25s"><path d="M-14-19h28v38h-28z"/><path class="ic" transform="rotate(0.0)" d="M-2-8a6 6 0 1 0 3.2 11L6 8l2-2-4.8-4.8A6 6 0 0 0-2-8zm0 3a3 3 0 1 1 0 6 3 3 0 0 1 0-6z"/></g></g><g transform="translate(360.0 131.0) rotate(0.0) scale(1.2)"><g class="pg" style="animation-delay:-4.50s"><path d="M-14-19h28v38h-28z"/><path class="ic" transform="rotate(0.0)" d="M-2-8a6 6 0 1 0 3.2 11L6 8l2-2-4.8-4.8A6 6 0 0 0-2-8zm0 3a3 3 0 1 1 0 6 3 3 0 0 1 0-6z"/></g></g><g transform="translate(313.1 200.3) rotate(0.0) scale(1.2)"><g class="pg" style="animation-delay:-3.75s"><path d="M-14-19h28v38h-28z"/><path class="ic" transform="rotate(0.0)" d="M-2-8a6 6 0 1 0 3.2 11L6 8l2-2-4.8-4.8A6 6 0 0 0-2-8zm0 3a3 3 0 1 1 0 6 3 3 0 0 1 0-6z"/></g></g><g transform="translate(200.0 229.0) rotate(0.0) scale(1.2)"><g class="pg" style="animation-delay:-3.00s"><path d="M-14-19h28v38h-28z"/><path class="ic" transform="rotate(0.0)" d="M-2-8a6 6 0 1 0 3.2 11L6 8l2-2-4.8-4.8A6 6 0 0 0-2-8zm0 3a3 3 0 1 1 0 6 3 3 0 0 1 0-6z"/></g></g><g transform="translate(86.9 200.3) rotate(0.0) scale(1.2)"><g class="pg" style="animation-delay:-2.25s"><path d="M-14-19h28v38h-28z"/><path class="ic" transform="rotate(0.0)" d="M-2-8a6 6 0 1 0 3.2 11L6 8l2-2-4.8-4.8A6 6 0 0 0-2-8zm0 3a3 3 0 1 1 0 6 3 3 0 0 1 0-6z"/></g></g><g transform="translate(40.0 131.0) rotate(0.0) scale(1.2)"><g class="pg" style="animation-delay:-1.50s"><path d="M-14-19h28v38h-28z"/><path class="ic" transform="rotate(0.0)" d="M-2-8a6 6 0 1 0 3.2 11L6 8l2-2-4.8-4.8A6 6 0 0 0-2-8zm0 3a3 3 0 1 1 0 6 3 3 0 0 1 0-6z"/></g></g><g transform="translate(86.9 61.7) rotate(0.0) scale(1.2)"><g class="pg" style="animation-delay:-0.75s"><path d="M-14-19h28v38h-28z"/><path class="ic" transform="rotate(0.0)" d="M-2-8a6 6 0 1 0 3.2 11L6 8l2-2-4.8-4.8A6 6 0 0 0-2-8zm0 3a3 3 0 1 1 0 6 3 3 0 0 1 0-6z"/></g></g><g transform="translate(-20.0 -117.6) scale(1.1)"><path fill="#D0704E" d="M155 200h90v40h-90zM143 214h12v13h-12zM245 214h12v13h-12zM163 240h9v13h-9zM178 240h9v13h-9zM213 240h9v13h-9zM228 240h9v13h-9z"/><path fill="#090908" d="M170 206h10v14h-10zM220 206h10v14h-10z"/></g></svg>
+<h1 tabindex="-1">Acha as <em>brechas</em> do seu app</h1>
+<p>O Grim Prompter lê o seu código do jeito que um hacker leria e mostra onde está cada risco. São 3 passos, é só copiar e colar.</p>
+<div class="enviar"><p>Você vai fazer isso no computador. Manda a página pra lá:</p><small>Não dá no celular porque a ferramenta é instalada no ~/.claude do computador, e isso não vai pra sessão do celular.</small><button type="button" class="botao cheio" data-enviar>Mandar pro computador</button></div>
+<div class="comecar"><div class="um"><a class="botao cheio" href="#passo-1">Começar</a></div></div>
+<p class="precisa">Você precisa do Claude Code. <a href="https://code.claude.com/docs/pt/setup" target="_blank" rel="noopener">Ainda não tenho</a></p>
+</section>
+<section class="tela passo" id="passo-1"><header><span class="rotulo">Passo 1 de 3</span><h2 tabindex="-1">Instala a ferramenta</h2><p>Você cola um pedido e o próprio Claude instala.</p></header>
+<ol class="etapas">
+<li class="etapa"><div>
+<h3>Cola este pedido no Claude Code</h3>
+<div class="copia pedido"><div><span>Claude Code</span><button type="button">Copiar</button></div><pre>Instale o Grim Prompter pra todos os meus projetos:
+
+1. Clone https://github.com/jmanico/grim-prompter na pasta grim-prompter, dentro da minha pasta de usuário.
+2. Ligue a pasta skills/threat-model dele em ~/.claude/skills/threat-model. No Mac, use um link simbólico. No Windows, use uma junção de pasta (mklink /J), que não precisa de administrador. Não copie a pasta: a skill precisa do link.
+
+Se eu não tiver o Git, me ajude a instalar. Se já existir algo nesses lugares, me pergunte antes de trocar.</pre></div>
+<p>Ele vai pedir permissão pra baixar os arquivos. Pode aceitar.</p>
+</div></li>
+<li class="etapa"><div>
+<h3>Fecha e abre o Claude</h3>
+<p>Digita <code>/exit</code> e abre o Claude Code de novo, na pasta do seu app.</p>
+<p class="certo">Digita <code>/threat</code>. Se aparecer o <code>/threat-model</code>, tá instalado.</p>
+</div></li>
+</ol>
+<nav class="andar"><a class="botao" href="#inicio">Voltar</a><a class="botao cheio" href="#passo-2">Feito, ir pro passo 2</a></nav></section>
+<section class="tela passo" id="passo-2"><header><span class="rotulo">Passo 2 de 3</span><h2 tabindex="-1">Caça as brechas</h2><p>Ele só lê o código. Não muda nenhuma linha.</p></header>
+<ol class="etapas">
+<li class="etapa"><div>
+<h3>Roda a análise</h3>
+<div class="copia pedido"><div><span>Claude Code</span><button type="button">Copiar</button></div><pre>/threat-model
+
+Escreva o relatório em português simples.</pre></div>
+<p>Demora alguns minutos. O resultado fica na pasta <code>threat-model</code>, dentro do projeto.</p>
+<p class="aviso">O relatório mostra os pontos fracos do seu app. Não publica essa pasta.</p>
+</div></li>
+<li class="etapa"><div>
+<h3>Pede a lista do que é urgente</h3>
+<div class="copia pedido"><div><span>Claude Code</span><button type="button">Copiar</button></div><pre>Leia o report.md que você acabou de criar e me mostre, em português, os riscos do mais grave pro menos grave. Pra cada um: o que pode acontecer, em que arquivo está e como corrigir.</pre></div>
+</div></li>
+</ol>
+<nav class="andar"><a class="botao" href="#passo-1">Voltar</a><a class="botao cheio" href="#passo-3">Feito, ir pro passo 3</a></nav></section>
+<section class="tela passo" id="passo-3"><header><span class="rotulo">Passo 3 de 3</span><h2 tabindex="-1">Fecha uma por uma</h2><p>Corrigir aos poucos evita quebrar o que já funciona.</p></header>
+<ol class="etapas">
+<li class="etapa"><div>
+<h3>Começa pela mais grave</h3>
+<div class="copia pedido"><div><span>Claude Code</span><button type="button">Copiar</button></div><pre>Corrija só o primeiro risco da lista. Antes, me explique o que vai mudar. Depois, teste se o app continua funcionando e me mostre o resultado.</pre></div>
+<p>Deu certo? Pede a próxima.</p>
+</div></li>
+<li class="etapa"><div>
+<h3>Roda a análise de novo</h3>
+<p>Quando terminar a lista, roda o <code>/threat-model</code> mais uma vez.</p>
+<p class="certo">As brechas corrigidas não podem mais aparecer.</p>
+</div></li>
+</ol>
+<nav class="andar"><a class="botao" href="#passo-2">Voltar</a><a class="botao cheio" href="#fim">Terminei</a></nav></section>
+<section class="tela fim" id="fim"><h2 tabindex="-1">Seu app tá mais <em>seguro</em></h2><p>Roda de novo sempre que mudar login, pagamento ou dados de clientes. Se o app guarda dados sensíveis, chama também um especialista.</p><p>Me conta no direct o que ele achou.</p><a class="botao cheio" href="https://ig.me/m/orafaelscosta">Contar no direct</a>
+<div class="ajuda"><span class="rotulo">Pra quando precisar</span>
+<details><summary>Quero desfazer tudo</summary><div>
+<div class="copia pedido"><div><span>Claude Code</span><button type="button">Copiar</button></div><pre>Remova o Grim Prompter: tire só o link ~/.claude/skills/threat-model e depois apague a pasta grim-prompter da minha pasta de usuário.</pre></div>
+</div></details>
+</div>
+<a class="botao" href="#passo-3">Voltar ao passo 3</a></section>
+</main>
+<script src="../base.js"></script>
+</body>
+</html>
