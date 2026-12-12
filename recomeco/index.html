@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="pt-BR" data-pagina="recomeco" data-modo="passos" data-opcoes="computador celular">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Recomeça sem repetir o erro</title>
+<meta name="description" content="São dois pedidos: um guarda tudo num arquivo antes de limpar a conversa, o outro continua dali.">
+<meta name="theme-color" content="#090908">
+<meta property="og:title" content="Recomeça sem repetir o erro">
+<meta property="og:description" content="São dois pedidos: um guarda tudo num arquivo antes de limpar a conversa, o outro continua dali.">
+<script>document.documentElement.classList.add('js')</script>
+<link rel="icon" href="../marca.svg">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Semi+Condensed:wght@400;500;600&family=Bebas+Neue&family=JetBrains+Mono:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="../base.css">
+</head>
+<body>
+<div class="topo"><div class="folha">
+<a class="nome" href="#inicio" aria-label="Sistema DELEGA, voltar ao início"><svg viewBox="0 0 42 42" fill="#C79A3B" aria-hidden="true"><path d="M7 0H42V42H35V7H7Z"/><path d="M29 14.5H8.6L3.8 19.8H13.8L16 22L1 37.7V41H7.2L20 27.8L22.5 29V38.8L29 33.2Z"/></svg><span>SISTEMA <em>DELEGA</em></span></a>
+<nav class="trilha" aria-label="Passos"><a href="#passo-1" aria-label="Passo 1">1</a><a href="#passo-2" aria-label="Passo 2">2</a></nav>
+<button type="button" class="trocar"></button>
+<a class="perfil" href="https://instagram.com/orafaelscosta">@orafaelscosta</a>
+</div></div>
+<main class="folha">
+<section class="tela abertura" id="inicio">
+<svg class="desenho" viewBox="0 0 400 262" aria-hidden="true"><g transform="translate(56.0 60.0) rotate(0.0) scale(1.35)"><g class="pg" style="animation-delay:-6.00s"><path d="M-14-19h28v38h-28z"/><path class="ic" transform="rotate(0.0)" d="M-6-8H6v3H-6zM-6-1H6v3H-6zM-6 6H2v3H-6z"/></g></g><g transform="translate(128.0 60.0) rotate(0.0) scale(1.35)"><g class="pg" style="animation-delay:-4.80s"><path d="M-14-19h28v38h-28z"/><path class="ic" transform="rotate(0.0)" d="M-6-8H6v3H-6zM-6-1H6v3H-6zM-6 6H2v3H-6z"/></g></g><g transform="translate(200.0 60.0) rotate(0.0) scale(1.35)"><g class="pg" style="animation-delay:-3.60s"><path d="M-14-19h28v38h-28z"/><path class="ic" transform="rotate(0.0)" d="M-6-8H6v3H-6zM-6-1H6v3H-6zM-6 6H2v3H-6z"/></g></g><g transform="translate(272.0 60.0) rotate(0.0) scale(1.35)"><g class="pg" style="animation-delay:-2.40s"><path d="M-14-19h28v38h-28z"/><path class="ic" transform="rotate(0.0)" d="M-6-8H6v3H-6zM-6-1H6v3H-6zM-6 6H2v3H-6z"/></g></g><g transform="translate(344.0 60.0) rotate(0.0) scale(1.35)"><g class="pg" style="animation-delay:-1.20s"><path d="M-14-19h28v38h-28z"/><path class="ic" transform="rotate(0.0)" d="M-6-8H6v3H-6zM-6-1H6v3H-6zM-6 6H2v3H-6z"/></g></g><path fill="#E8C277" d="M196 118h8v18h11l-15 18-15-18h11z"/><g transform="translate(-40.0 -61.2) scale(1.2)"><path fill="#D0704E" d="M155 200h90v40h-90zM143 214h12v13h-12zM245 214h12v13h-12zM163 240h9v13h-9zM178 240h9v13h-9zM213 240h9v13h-9zM228 240h9v13h-9z"/><path fill="#090908" d="M170 206h10v14h-10zM220 206h10v14h-10z"/></g></svg>
+<h1 tabindex="-1">Recomeça sem <em>repetir</em> o erro</h1>
+<p>São dois pedidos: um guarda tudo num arquivo antes de limpar a conversa, o outro continua dali.</p>
+<div class="comecar"><span class="rotulo">Onde você vai fazer?</span><div><a class="botao cheio" href="#passo-1" data-comecar="computador">Computador</a><a class="botao cheio" href="#passo-1" data-comecar="celular">Celular</a></div></div><div class="enviar"><p>Prefere o computador? Manda a página pra lá:</p><button type="button" class="botao" data-enviar>Mandar pro computador</button></div>
+
+<p class="precisa">Você precisa do Claude Code. <a href="https://code.claude.com/docs/pt/setup" target="_blank" rel="noopener">Ainda não tenho</a></p>
+</section>
+<section class="tela passo" id="passo-1"><header><span class="rotulo">Passo 1 de 2</span><h2 tabindex="-1">Guarda o que importa</h2><p>O Claude anota onde você parou e, principalmente, o que não funcionou.</p></header>
+<ol class="etapas">
+<li class="etapa"><div>
+<h3>Na conversa que já está longa, cola</h3>
+<div class="copia pedido"><div><span>Claude Code</span><button type="button">Copiar</button></div><pre>Crie o arquivo PASSAGEM.md na pasta deste projeto com:
+1. O objetivo.
+2. Onde paramos.
+3. O que mudou e em quais arquivos.
+4. O que falhou e por quê, com cada tentativa marcada como FALHOU.
+5. O próximo passo.
+
+Escreva só o que aconteceu nesta conversa. Se não tiver certeza, escreva &quot;a confirmar&quot;. Não inclua senhas nem chaves de acesso.</pre></div>
+<p data-para="celular">No celular, o arquivo fica na sessão da nuvem. Se for continuar outro dia, pede também pra ele fazer commit e push do PASSAGEM.md.</p>
+</div></li>
+<li class="etapa"><div>
+<h3>Confere a parte do que falhou</h3>
+<p>É a mais importante. Faltou alguma tentativa? Pede pra ele incluir.</p>
+<p class="certo" data-para="computador">Abre o <code>PASSAGEM.md</code>: os erros têm que estar marcados como FALHOU.</p>
+<div class="copia pedido" data-para="celular"><div><span>Claude Code</span><button type="button">Copiar</button></div><pre>Me mostre o PASSAGEM.md inteiro.</pre></div>
+<p class="certo" data-para="celular">Ele te mostra o arquivo: os erros têm que estar marcados como FALHOU.</p>
+</div></li>
+</ol>
+<nav class="andar"><a class="botao" href="#inicio">Voltar</a><a class="botao cheio" href="#passo-2">Feito, ir pro passo 2</a></nav></section>
+<section class="tela passo" id="passo-2"><header><span class="rotulo">Passo 2 de 2</span><h2 tabindex="-1">Limpa e continua</h2><p>A conversa nova começa leve e já sabe o que não adianta tentar.</p></header>
+<ol class="etapas">
+<li class="etapa"><div>
+<h3>Limpa a conversa</h3>
+<div class="copia pedido"><div><span>Claude Code</span><button type="button">Copiar</button></div><pre>/clear</pre></div>
+</div></li>
+<li class="etapa"><div>
+<h3>Cola o segundo pedido</h3>
+<div class="copia pedido"><div><span>Claude Code</span><button type="button">Copiar</button></div><pre>Leia o PASSAGEM.md, confira os arquivos atuais e continue do próximo passo. Não repita o que está marcado como FALHOU.</pre></div>
+<p class="certo">Ele tem que te dizer o próximo passo sem você explicar nada.</p>
+</div></li>
+</ol>
+<nav class="andar"><a class="botao" href="#passo-1">Voltar</a><a class="botao cheio" href="#fim">Funcionou!</a></nav></section>
+<section class="tela fim" id="fim"><h2 tabindex="-1">Recomeço <em>limpo</em></h2><p>Usa sempre que a conversa ficar longa ou o Claude insistir no mesmo erro.</p><p>Me conta no direct se ele parou de errar igual.</p><a class="botao cheio" href="https://ig.me/m/orafaelscosta">Contar no direct</a>
+<div class="ajuda"><span class="rotulo">Pra quando precisar</span>
+<details><summary>Quero fazer isso com um comando só</summary><div>
+<p data-para="computador">Cola isto uma vez. Depois é só digitar <code>/passagem</code> antes de limpar a conversa:</p>
+<div class="copia pedido" data-para="computador"><div><span>Claude Code</span><button type="button">Copiar</button></div><pre>Crie uma skill pessoal chamada passagem, em ~/.claude/skills/passagem/SKILL.md, que só roda quando eu digitar /passagem.
+
+Ela cria ou atualiza o arquivo PASSAGEM.md na pasta do projeto com: o objetivo, onde paramos, o que mudou e em quais arquivos, o que falhou e por quê (cada tentativa marcada como FALHOU) e o próximo passo. Só o que aconteceu na conversa, sem senhas nem chaves de acesso.</pre></div>
+<p data-para="celular">No celular, a skill fica no projeto. Cola isto uma vez. Numa sessão nova, é só digitar <code>/passagem</code> antes de limpar a conversa:</p>
+<div class="copia pedido" data-para="celular"><div><span>Claude Code</span><button type="button">Copiar</button></div><pre>Crie uma skill do projeto chamada passagem, em .claude/skills/passagem/SKILL.md, que só roda quando eu digitar /passagem.
+
+Ela cria ou atualiza o arquivo PASSAGEM.md na pasta do projeto com: o objetivo, onde paramos, o que mudou e em quais arquivos, o que falhou e por quê (cada tentativa marcada como FALHOU) e o próximo passo. Só o que aconteceu na conversa, sem senhas nem chaves de acesso.
+
+Depois faça commit e push da skill.</pre></div>
+</div></details>
+</div>
+<a class="botao" href="#passo-2">Voltar ao passo 2</a></section>
+</main>
+<script src="../base.js"></script>
+</body>
+</html>
