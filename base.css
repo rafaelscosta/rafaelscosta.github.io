@@ -158,6 +158,57 @@ details > div { display: grid; gap: 12px; padding: 2px 0 24px }
 .fim { justify-items: center; gap: 18px; padding: 64px 0 80px; text-align: center }
 .fim .ajuda { margin: 34px 0 12px }
 .fim p { max-width: 30em }
+
+/* anexos: skills (.zip), guias (.md) e arquivos para baixar */
+.anexos { display: grid; gap: 10px; width: min(100%, 560px); margin-top: 12px; text-align: left }
+.anexo-card { display: grid; gap: 4px; padding: 14px 16px; background: var(--carvao); border: 1px solid var(--filete); text-decoration: none; color: var(--texto) }
+.anexo-card b { color: var(--marfim); font-size: 20px; line-height: 1.2 }
+.anexo-card small { color: var(--apagado); font-size: 16px; line-height: 1.35 }
+.anexo-card:hover { border-color: var(--latao-claro) }
+.anexo-card:hover b { color: var(--latao-claro) }
+
+/* captura de lead + ponte segmentada (B2C vs B2B) */
+.captura { display: grid; gap: 14px; width: min(100%, 600px); padding: 24px 20px; margin: 14px 0 6px; text-align: left; background: var(--carvao); border: 1px solid var(--filete); border-image: var(--moldura) 10 / 9px stretch }
+.captura h3, .captura h4 { color: var(--marfim); font: 400 clamp(30px, 6vw, 42px)/.98 var(--f-titulo); letter-spacing: .02em }
+.captura p { max-width: none; font-size: 18px; line-height: 1.45 }
+.cap-perfis { display: grid; grid-template-columns: 1fr 1fr; gap: 8px }
+.cap-perfil { min-height: 46px; padding: 8px 12px; border: 1px solid var(--filete); background: var(--fita); color: var(--texto); font: 600 15px/1.2 var(--f-texto); text-align: left }
+.cap-perfil.ativo { border-color: var(--latao-claro); background: rgba(199, 154, 59, .16); color: var(--marfim) }
+.cap-form { display: grid; gap: 10px }
+.cap-form input, .cap-form select { width: 100%; min-height: 48px; padding: 10px 12px; background: var(--fita); border: 1px solid var(--filete); color: var(--marfim); font: 400 17px/1.3 var(--f-texto); border-radius: 0 }
+.cap-form input::placeholder { color: var(--apagado) }
+.cap-form input:focus, .cap-form select:focus { outline: 2px solid var(--latao-claro); outline-offset: 0; border-color: var(--latao-claro) }
+.cap-form button[disabled] { opacity: .55; cursor: progress }
+.cap-erro { color: var(--terracota); font-size: 16px; font-weight: 500 }
+.cap-oferta, .cap-ok { display: grid; gap: 10px; padding-top: 8px; border-top: 1px solid var(--linha) }
+.cap-acoes { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 4px }
+
+/* páginas comerciais (/primeiro-funcionario/ e /ia-em-producao/) */
+.comercial { display: grid; gap: 48px; padding: 40px 0 88px }
+.cm-hero { display: grid; gap: 14px; justify-items: start; padding-bottom: 12px; border-bottom: 1px solid var(--linha) }
+.cm-hero h1 { color: var(--marfim); font: 400 clamp(50px, 11vw, 88px)/.92 var(--f-titulo); letter-spacing: .01em; text-wrap: balance }
+.cm-hero h1 em, .cm-bloco h2 em { font-style: normal; color: var(--latao-claro) }
+.cm-sub { max-width: 38em; font-size: 21px; line-height: 1.45 }
+.cm-cta-bar { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 8px }
+.cm-bloco { display: grid; gap: 18px }
+.cm-bloco h2 { color: var(--marfim); font: 400 clamp(34px, 7vw, 52px)/.96 var(--f-titulo); letter-spacing: .01em; text-wrap: balance }
+.cm-promessa { display: grid; gap: 10px; padding: 22px 20px; background: var(--carvao); border-left: 3px solid var(--latao) }
+.cm-dupla { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 14px }
+.cm-tres { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 14px }
+.cm-quatro { display: grid; grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); gap: 12px }
+.cm-card, .cm-etapa { display: grid; gap: 10px; align-content: start; padding: 18px 16px; background: var(--carvao); border: 1px solid var(--filete) }
+.cm-card.destaque-card { border-color: var(--latao); background: var(--elevado) }
+.cm-card.apagado-card { opacity: .82 }
+.cm-card h3, .cm-etapa b { color: var(--marfim); font-size: 22px; line-height: 1.2 }
+.cm-card ul { margin: 0; padding-left: 18px; display: grid; gap: 6px; font-size: 17px }
+.cm-etapa span { display: inline-grid; place-items: center; width: 34px; height: 34px; border: 1px solid var(--filete); color: var(--latao-claro); font: 600 14px/1 var(--f-mono) }
+.cm-etapa p, .cm-card p { font-size: 17px; line-height: 1.4 }
+.cm-form-card { width: 100%; max-width: 720px }
+.cm-linha-dupla { display: grid; grid-template-columns: 1fr 1fr; gap: 10px }
+.cm-campo { display: grid; gap: 6px }
+@media (max-width: 560px) {
+  .cap-perfis, .cm-linha-dupla { grid-template-columns: 1fr }
+}
 @media (max-width: 480px) {
   .etapa { column-gap: 12px }
   .etapa > div > :not(h3) { margin-left: -48px }

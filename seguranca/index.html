@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="pt-BR" data-pagina="seguranca" data-modo="passos">
+<html lang="pt-BR" data-pagina="seguranca" data-modo="passos" data-leads="https://leads-delega.187.77.251.210.sslip.io/v1/leads">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -18,7 +18,7 @@
 <div class="topo"><div class="folha">
 <a class="nome" href="#inicio" aria-label="Sistema DELEGA, voltar ao início"><svg viewBox="0 0 42 42" fill="#C79A3B" aria-hidden="true"><path d="M7 0H42V42H35V7H7Z"/><path d="M29 14.5H8.6L3.8 19.8H13.8L16 22L1 37.7V41H7.2L20 27.8L22.5 29V38.8L29 33.2Z"/></svg><span>SISTEMA <em>DELEGA</em></span></a>
 <nav class="trilha" aria-label="Passos"><a href="#passo-1" aria-label="Passo 1">1</a><a href="#passo-2" aria-label="Passo 2">2</a><a href="#passo-3" aria-label="Passo 3">3</a></nav>
-<a class="perfil" href="https://instagram.com/orafaelscosta">@orafaelscosta</a>
+<a class="perfil" href="https://instagram.com/orafaelscosta?utm_source=instagram&amp;utm_medium=direct&amp;utm_campaign=seguranca">@orafaelscosta</a>
 </div></div>
 <main class="folha">
 <section class="tela abertura" id="inicio">
@@ -27,12 +27,12 @@
 <p>A Security Audit é a skill grátis da Cloudflare. Um agente acha a falha, e outro tenta provar que ela não existe. São 3 passos, é só copiar e colar.</p>
 <div class="enviar"><p>Você vai fazer isso no computador. Manda a página pra lá:</p><button type="button" class="botao cheio" data-enviar>Mandar pro computador</button></div>
 <div class="comecar"><div class="um"><a class="botao cheio" href="#passo-1">Começar</a></div></div>
-<p class="precisa">Você precisa do Claude Code. <a href="https://code.claude.com/docs/pt/setup" target="_blank" rel="noopener">Ainda não tenho</a></p>
+<p class="precisa">Você precisa do Claude Code. <a href="https://code.claude.com/docs/pt/setup?utm_source=instagram&amp;utm_medium=direct&amp;utm_campaign=seguranca" target="_blank" rel="noopener">Ainda não tenho</a></p>
 </section>
 <section class="tela passo" id="passo-1"><header><span class="rotulo">Passo 1 de 3</span><h2 tabindex="-1">Instala a skill</h2><p>Você cola um pedido e o próprio Claude instala.</p></header>
 <ol class="etapas">
 <li class="etapa"><div>
-<h3>Cola este pedido no Claude Code</h3>
+<h3><span>Cola este pedido no Claude Code</span></h3>
 <div class="copia pedido"><div><span>Claude Code</span><button type="button">Copiar</button></div><pre>Instale a skill Security Audit, da Cloudflare, pra todos os meus projetos, com este comando:
 npx skills add https://github.com/cloudflare/security-audit-skill --skill security-audit -g -a claude-code -y
 
@@ -40,16 +40,16 @@ Ela precisa do Node. Se eu não tiver, me ajude a instalar.</pre></div>
 <p>Ele vai pedir permissão pra rodar o comando. Pode aceitar.</p>
 </div></li>
 <li class="etapa"><div>
-<h3>Fecha e abre o Claude</h3>
-<p>Digita <code>/exit</code> e abre o Claude Code de novo, na pasta do seu app.</p>
-<p class="certo">Digita <code>/security</code>. O <code>/security-audit</code> tem que aparecer.</p>
+<h3><span>Fecha e abre o Claude</span></h3>
+<p>Digita <button type="button" class="cod-copia" data-copiar="/exit" aria-label="Copiar /exit"><code>/exit</code></button> e abre o Claude Code de novo, na pasta do seu app.</p>
+<p class="certo">Digita <button type="button" class="cod-copia" data-copiar="/security" aria-label="Copiar /security"><code>/security</code></button>. O <button type="button" class="cod-copia" data-copiar="/security-audit" aria-label="Copiar /security-audit"><code>/security-audit</code></button> tem que aparecer.</p>
 </div></li>
 </ol>
 <nav class="andar"><a class="botao" href="#inicio">Voltar</a><a class="botao cheio" href="#passo-2">Feito, ir pro passo 2</a></nav></section>
 <section class="tela passo" id="passo-2"><header><span class="rotulo">Passo 2 de 3</span><h2 tabindex="-1">Roda a auditoria</h2><p>Vários agentes trabalham ao mesmo tempo, então ela demora e gasta bastante do seu limite.</p></header>
 <ol class="etapas uma">
 <li class="etapa"><div>
-<h3>Cola este pedido</h3>
+<h3><span>Cola este pedido</span></h3>
 <div class="copia pedido"><div><span>Claude Code</span><button type="button">Copiar</button></div><pre>/security-audit Faça uma auditoria de segurança completa deste projeto. Não mude nenhum arquivo do código.
 
 No fim, me explique em português simples: o que foi confirmado, o que ainda precisa checar e onde ficou o relatório.</pre></div>
@@ -67,20 +67,49 @@ No fim, me explique em português simples: o que foi confirmado, o que ainda pre
 <section class="tela passo" id="passo-3"><header><span class="rotulo">Passo 3 de 3</span><h2 tabindex="-1">Corrige e roda de novo</h2><p>Cada rodada acha coisa que a outra deixou passar. Eu recomendo pelo menos três.</p></header>
 <ol class="etapas">
 <li class="etapa"><div>
-<h3>Corrige a mais grave</h3>
+<h3><span>Corrige a mais grave</span></h3>
 <div class="copia pedido"><div><span>Claude Code</span><button type="button">Copiar</button></div><pre>Corrija só a falha confirmada mais grave. Antes, me explique o que vai mudar. Depois, teste se o app continua funcionando e me mostre o resultado.</pre></div>
 <p>Deu certo? Pede a próxima.</p>
 </div></li>
 <li class="etapa"><div>
-<h3>Faz outra rodada</h3>
+<h3><span>Faz outra rodada</span></h3>
 <div class="copia pedido"><div><span>Claude Code</span><button type="button">Copiar</button></div><pre>/security-audit Faça uma nova rodada. Use as anteriores pra procurar onde ainda não olhou e confira se as correções funcionaram. Não mude nenhum arquivo do código.</pre></div>
 </div></li>
 </ol>
 <nav class="andar"><a class="botao" href="#passo-2">Voltar</a><a class="botao cheio" href="#fim">Terminei</a></nav></section>
-<section class="tela fim" id="fim"><h2 tabindex="-1">Seu app tá mais <em>seguro</em></h2><p>Roda de novo sempre que mudar login, pagamento ou dados de clientes. Se o app guarda dados sensíveis, chama também um especialista.</p><p>Me conta no direct o que ele achou.</p><a class="botao cheio" href="https://ig.me/m/orafaelscosta">Contar no direct</a>
+<section class="tela fim" id="fim"><h2 tabindex="-1">Seu app tá mais <em>seguro</em></h2><p>Roda de novo sempre que mudar login, pagamento ou dados de clientes. Se o app guarda dados sensíveis, chama também um especialista.</p><p>Me conta no direct o que ele achou.</p>
+<div class="captura" data-captura="seguranca">
+<span class="rotulo">PRÓXIMO PASSO · SISTEMA DELEGA</span>
+<h3>Quer ir além deste tutorial?</h3>
+<p>Escolha o seu momento para liberar o próximo passo certo e receber novos materiais práticos direto no seu contato:</p>
+<div class="cap-perfis" role="group" aria-label="Seu momento atual">
+  <button type="button" class="cap-perfil ativo" data-perfil="profissional">Uso IA no meu trabalho</button>
+  <button type="button" class="cap-perfil" data-perfil="empresa">Sou dono ou gestor de empresa</button>
+</div>
+<form class="cap-form" novalidate>
+  <input type="text" name="nome" placeholder="Seu nome" autocomplete="name" required>
+  <input type="tel" name="whatsapp" placeholder="WhatsApp com DDD" autocomplete="tel" required>
+  <input type="email" name="email" placeholder="Seu melhor e-mail" autocomplete="email" required>
+  <button type="submit" class="botao cheio">Liberar meu próximo passo</button>
+  <p class="cap-erro" hidden></p>
+</form>
+<div class="cap-oferta" data-oferta="profissional" hidden>
+  <span class="rotulo">PARA USO PROFISSIONAL</span>
+  <h4>Seu Primeiro Funcionário de IA</h4>
+  <p>Saia de pedidos soltos no chat e monte uma rotina estruturada que entrega trabalho pronto no seu padrão.</p>
+  <a class="botao cheio" href="../primeiro-funcionario/">Conhecer Seu Primeiro Funcionário de IA</a>
+</div>
+<div class="cap-oferta" data-oferta="empresa" hidden>
+  <span class="rotulo">IA EM PRODUÇÃO · PARA EMPRESAS</span>
+  <h4>Além do chat. Dentro da operação.</h4>
+  <p>Em até 30 dias, colocamos um processo crítico da sua empresa em produção supervisionada, integrada e mensurável.</p>
+  <a class="botao cheio" href="../ia-em-producao/">Fazer avaliação Workflow Fit (2 min)</a>
+</div>
+</div>
+<a class="botao" href="https://ig.me/m/orafaelscosta">Contar no direct</a>
 <div class="ajuda"><span class="rotulo">Pra quando precisar</span>
 <details><summary>Quero desfazer tudo</summary><div>
-<p>Na sua pasta de usuário, apaga a pasta <code>.claude/skills/security-audit</code>. Os relatórios ficam em <code>security-audit-skill</code>.</p>
+<p>Na sua pasta de usuário, apaga a pasta <button type="button" class="cod-copia" data-copiar=".claude/skills/security-audit" aria-label="Copiar .claude/skills/security-audit"><code>.claude/skills/security-audit</code></button>. Os relatórios ficam em <button type="button" class="cod-copia" data-copiar="security-audit-skill" aria-label="Copiar security-audit-skill"><code>security-audit-skill</code></button>.</p>
 </div></details>
 </div>
 <a class="botao" href="#passo-3">Voltar ao passo 3</a></section>

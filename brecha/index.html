@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="pt-BR" data-pagina="brecha" data-modo="passos">
+<html lang="pt-BR" data-pagina="brecha" data-modo="passos" data-leads="https://leads-delega.187.77.251.210.sslip.io/v1/leads">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -18,7 +18,7 @@
 <div class="topo"><div class="folha">
 <a class="nome" href="#inicio" aria-label="Sistema DELEGA, voltar ao início"><svg viewBox="0 0 42 42" fill="#C79A3B" aria-hidden="true"><path d="M7 0H42V42H35V7H7Z"/><path d="M29 14.5H8.6L3.8 19.8H13.8L16 22L1 37.7V41H7.2L20 27.8L22.5 29V38.8L29 33.2Z"/></svg><span>SISTEMA <em>DELEGA</em></span></a>
 <nav class="trilha" aria-label="Passos"><a href="#passo-1" aria-label="Passo 1">1</a><a href="#passo-2" aria-label="Passo 2">2</a><a href="#passo-3" aria-label="Passo 3">3</a></nav>
-<a class="perfil" href="https://instagram.com/orafaelscosta">@orafaelscosta</a>
+<a class="perfil" href="https://instagram.com/orafaelscosta?utm_source=instagram&amp;utm_medium=direct&amp;utm_campaign=brecha">@orafaelscosta</a>
 </div></div>
 <main class="folha">
 <section class="tela abertura" id="inicio">
@@ -27,12 +27,12 @@
 <p>O Grim Prompter lê o seu código do jeito que um hacker leria e mostra onde está cada risco. São 3 passos, é só copiar e colar.</p>
 <div class="enviar"><p>Você vai fazer isso no computador. Manda a página pra lá:</p><small>Não dá no celular porque a ferramenta é instalada no ~/.claude do computador, e isso não vai pra sessão do celular.</small><button type="button" class="botao cheio" data-enviar>Mandar pro computador</button></div>
 <div class="comecar"><div class="um"><a class="botao cheio" href="#passo-1">Começar</a></div></div>
-<p class="precisa">Você precisa do Claude Code. <a href="https://code.claude.com/docs/pt/setup" target="_blank" rel="noopener">Ainda não tenho</a></p>
+<p class="precisa">Você precisa do Claude Code. <a href="https://code.claude.com/docs/pt/setup?utm_source=instagram&amp;utm_medium=direct&amp;utm_campaign=brecha" target="_blank" rel="noopener">Ainda não tenho</a></p>
 </section>
 <section class="tela passo" id="passo-1"><header><span class="rotulo">Passo 1 de 3</span><h2 tabindex="-1">Instala a ferramenta</h2><p>Você cola um pedido e o próprio Claude instala.</p></header>
 <ol class="etapas">
 <li class="etapa"><div>
-<h3>Cola este pedido no Claude Code</h3>
+<h3><span>Cola este pedido no Claude Code</span></h3>
 <div class="copia pedido"><div><span>Claude Code</span><button type="button">Copiar</button></div><pre>Instale o Grim Prompter pra todos os meus projetos:
 
 1. Clone https://github.com/jmanico/grim-prompter na pasta grim-prompter, dentro da minha pasta de usuário.
@@ -42,24 +42,24 @@ Se eu não tiver o Git, me ajude a instalar. Se já existir algo nesses lugares,
 <p>Ele vai pedir permissão pra baixar os arquivos. Pode aceitar.</p>
 </div></li>
 <li class="etapa"><div>
-<h3>Fecha e abre o Claude</h3>
-<p>Digita <code>/exit</code> e abre o Claude Code de novo, na pasta do seu app.</p>
-<p class="certo">Digita <code>/threat</code>. Se aparecer o <code>/threat-model</code>, tá instalado.</p>
+<h3><span>Fecha e abre o Claude</span></h3>
+<p>Digita <button type="button" class="cod-copia" data-copiar="/exit" aria-label="Copiar /exit"><code>/exit</code></button> e abre o Claude Code de novo, na pasta do seu app.</p>
+<p class="certo">Digita <button type="button" class="cod-copia" data-copiar="/threat" aria-label="Copiar /threat"><code>/threat</code></button>. Se aparecer o <button type="button" class="cod-copia" data-copiar="/threat-model" aria-label="Copiar /threat-model"><code>/threat-model</code></button>, tá instalado.</p>
 </div></li>
 </ol>
 <nav class="andar"><a class="botao" href="#inicio">Voltar</a><a class="botao cheio" href="#passo-2">Feito, ir pro passo 2</a></nav></section>
 <section class="tela passo" id="passo-2"><header><span class="rotulo">Passo 2 de 3</span><h2 tabindex="-1">Caça as brechas</h2><p>Ele só lê o código. Não muda nenhuma linha.</p></header>
 <ol class="etapas">
 <li class="etapa"><div>
-<h3>Roda a análise</h3>
+<h3><span>Roda a análise</span></h3>
 <div class="copia pedido"><div><span>Claude Code</span><button type="button">Copiar</button></div><pre>/threat-model
 
 Escreva o relatório em português simples.</pre></div>
-<p>Demora alguns minutos. O resultado fica na pasta <code>threat-model</code>, dentro do projeto.</p>
+<p>Demora alguns minutos. O resultado fica na pasta <button type="button" class="cod-copia" data-copiar="threat-model" aria-label="Copiar threat-model"><code>threat-model</code></button>, dentro do projeto.</p>
 <p class="aviso">O relatório mostra os pontos fracos do seu app. Não publica essa pasta.</p>
 </div></li>
 <li class="etapa"><div>
-<h3>Pede a lista do que é urgente</h3>
+<h3><span>Pede a lista do que é urgente</span></h3>
 <div class="copia pedido"><div><span>Claude Code</span><button type="button">Copiar</button></div><pre>Leia o report.md que você acabou de criar e me mostre, em português, os riscos do mais grave pro menos grave. Pra cada um: o que pode acontecer, em que arquivo está e como corrigir.</pre></div>
 </div></li>
 </ol>
@@ -67,18 +67,47 @@ Escreva o relatório em português simples.</pre></div>
 <section class="tela passo" id="passo-3"><header><span class="rotulo">Passo 3 de 3</span><h2 tabindex="-1">Fecha uma por uma</h2><p>Corrigir aos poucos evita quebrar o que já funciona.</p></header>
 <ol class="etapas">
 <li class="etapa"><div>
-<h3>Começa pela mais grave</h3>
+<h3><span>Começa pela mais grave</span></h3>
 <div class="copia pedido"><div><span>Claude Code</span><button type="button">Copiar</button></div><pre>Corrija só o primeiro risco da lista. Antes, me explique o que vai mudar. Depois, teste se o app continua funcionando e me mostre o resultado.</pre></div>
 <p>Deu certo? Pede a próxima.</p>
 </div></li>
 <li class="etapa"><div>
-<h3>Roda a análise de novo</h3>
-<p>Quando terminar a lista, roda o <code>/threat-model</code> mais uma vez.</p>
+<h3><span>Roda a análise de novo</span></h3>
+<p>Quando terminar a lista, roda o <button type="button" class="cod-copia" data-copiar="/threat-model" aria-label="Copiar /threat-model"><code>/threat-model</code></button> mais uma vez.</p>
 <p class="certo">As brechas corrigidas não podem mais aparecer.</p>
 </div></li>
 </ol>
 <nav class="andar"><a class="botao" href="#passo-2">Voltar</a><a class="botao cheio" href="#fim">Terminei</a></nav></section>
-<section class="tela fim" id="fim"><h2 tabindex="-1">Seu app tá mais <em>seguro</em></h2><p>Roda de novo sempre que mudar login, pagamento ou dados de clientes. Se o app guarda dados sensíveis, chama também um especialista.</p><p>Me conta no direct o que ele achou.</p><a class="botao cheio" href="https://ig.me/m/orafaelscosta">Contar no direct</a>
+<section class="tela fim" id="fim"><h2 tabindex="-1">Seu app tá mais <em>seguro</em></h2><p>Roda de novo sempre que mudar login, pagamento ou dados de clientes. Se o app guarda dados sensíveis, chama também um especialista.</p><p>Me conta no direct o que ele achou.</p>
+<div class="captura" data-captura="brecha">
+<span class="rotulo">PRÓXIMO PASSO · SISTEMA DELEGA</span>
+<h3>Quer ir além deste tutorial?</h3>
+<p>Escolha o seu momento para liberar o próximo passo certo e receber novos materiais práticos direto no seu contato:</p>
+<div class="cap-perfis" role="group" aria-label="Seu momento atual">
+  <button type="button" class="cap-perfil ativo" data-perfil="profissional">Uso IA no meu trabalho</button>
+  <button type="button" class="cap-perfil" data-perfil="empresa">Sou dono ou gestor de empresa</button>
+</div>
+<form class="cap-form" novalidate>
+  <input type="text" name="nome" placeholder="Seu nome" autocomplete="name" required>
+  <input type="tel" name="whatsapp" placeholder="WhatsApp com DDD" autocomplete="tel" required>
+  <input type="email" name="email" placeholder="Seu melhor e-mail" autocomplete="email" required>
+  <button type="submit" class="botao cheio">Liberar meu próximo passo</button>
+  <p class="cap-erro" hidden></p>
+</form>
+<div class="cap-oferta" data-oferta="profissional" hidden>
+  <span class="rotulo">PARA USO PROFISSIONAL</span>
+  <h4>Seu Primeiro Funcionário de IA</h4>
+  <p>Saia de pedidos soltos no chat e monte uma rotina estruturada que entrega trabalho pronto no seu padrão.</p>
+  <a class="botao cheio" href="../primeiro-funcionario/">Conhecer Seu Primeiro Funcionário de IA</a>
+</div>
+<div class="cap-oferta" data-oferta="empresa" hidden>
+  <span class="rotulo">IA EM PRODUÇÃO · PARA EMPRESAS</span>
+  <h4>Além do chat. Dentro da operação.</h4>
+  <p>Em até 30 dias, colocamos um processo crítico da sua empresa em produção supervisionada, integrada e mensurável.</p>
+  <a class="botao cheio" href="../ia-em-producao/">Fazer avaliação Workflow Fit (2 min)</a>
+</div>
+</div>
+<a class="botao" href="https://ig.me/m/orafaelscosta">Contar no direct</a>
 <div class="ajuda"><span class="rotulo">Pra quando precisar</span>
 <details><summary>Quero desfazer tudo</summary><div>
 <div class="copia pedido"><div><span>Claude Code</span><button type="button">Copiar</button></div><pre>Remova o Grim Prompter: tire só o link ~/.claude/skills/threat-model e depois apague a pasta grim-prompter da minha pasta de usuário.</pre></div>

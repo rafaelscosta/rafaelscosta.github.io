@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="pt-BR" data-pagina="recomeco" data-modo="passos" data-opcoes="computador celular">
+<html lang="pt-BR" data-pagina="recomeco" data-modo="passos" data-leads="https://leads-delega.187.77.251.210.sslip.io/v1/leads" data-opcoes="computador celular">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -19,7 +19,7 @@
 <a class="nome" href="#inicio" aria-label="Sistema DELEGA, voltar ao início"><svg viewBox="0 0 42 42" fill="#C79A3B" aria-hidden="true"><path d="M7 0H42V42H35V7H7Z"/><path d="M29 14.5H8.6L3.8 19.8H13.8L16 22L1 37.7V41H7.2L20 27.8L22.5 29V38.8L29 33.2Z"/></svg><span>SISTEMA <em>DELEGA</em></span></a>
 <nav class="trilha" aria-label="Passos"><a href="#passo-1" aria-label="Passo 1">1</a><a href="#passo-2" aria-label="Passo 2">2</a></nav>
 <button type="button" class="trocar"></button>
-<a class="perfil" href="https://instagram.com/orafaelscosta">@orafaelscosta</a>
+<a class="perfil" href="https://instagram.com/orafaelscosta?utm_source=instagram&amp;utm_medium=direct&amp;utm_campaign=recomeco">@orafaelscosta</a>
 </div></div>
 <main class="folha">
 <section class="tela abertura" id="inicio">
@@ -28,12 +28,12 @@
 <p>São dois pedidos: um guarda tudo num arquivo antes de limpar a conversa, o outro continua dali.</p>
 <div class="comecar"><span class="rotulo">Onde você vai fazer?</span><div><a class="botao cheio" href="#passo-1" data-comecar="computador">Computador</a><a class="botao cheio" href="#passo-1" data-comecar="celular">Celular</a></div></div><div class="enviar"><p>Prefere o computador? Manda a página pra lá:</p><button type="button" class="botao" data-enviar>Mandar pro computador</button></div>
 
-<p class="precisa">Você precisa do Claude Code. <a href="https://code.claude.com/docs/pt/setup" target="_blank" rel="noopener">Ainda não tenho</a></p>
+<p class="precisa">Você precisa do Claude Code. <a href="https://code.claude.com/docs/pt/setup?utm_source=instagram&amp;utm_medium=direct&amp;utm_campaign=recomeco" target="_blank" rel="noopener">Ainda não tenho</a></p>
 </section>
 <section class="tela passo" id="passo-1"><header><span class="rotulo">Passo 1 de 2</span><h2 tabindex="-1">Guarda o que importa</h2><p>O Claude anota onde você parou e, principalmente, o que não funcionou.</p></header>
 <ol class="etapas">
 <li class="etapa"><div>
-<h3>Na conversa que já está longa, cola</h3>
+<h3><span>Na conversa que já está longa, cola</span></h3>
 <div class="copia pedido"><div><span>Claude Code</span><button type="button">Copiar</button></div><pre>Crie o arquivo PASSAGEM.md na pasta deste projeto com:
 1. O objetivo.
 2. Onde paramos.
@@ -45,9 +45,9 @@ Escreva só o que aconteceu nesta conversa. Se não tiver certeza, escreva &quot
 <p data-para="celular">No celular, o arquivo fica na sessão da nuvem. Se for continuar outro dia, pede também pra ele fazer commit e push do PASSAGEM.md.</p>
 </div></li>
 <li class="etapa"><div>
-<h3>Confere a parte do que falhou</h3>
+<h3><span>Confere a parte do que falhou</span></h3>
 <p>É a mais importante. Faltou alguma tentativa? Pede pra ele incluir.</p>
-<p class="certo" data-para="computador">Abre o <code>PASSAGEM.md</code>: os erros têm que estar marcados como FALHOU.</p>
+<p class="certo" data-para="computador">Abre o <button type="button" class="cod-copia" data-copiar="PASSAGEM.md" aria-label="Copiar PASSAGEM.md"><code>PASSAGEM.md</code></button>: os erros têm que estar marcados como FALHOU.</p>
 <div class="copia pedido" data-para="celular"><div><span>Claude Code</span><button type="button">Copiar</button></div><pre>Me mostre o PASSAGEM.md inteiro.</pre></div>
 <p class="certo" data-para="celular">Ele te mostra o arquivo: os erros têm que estar marcados como FALHOU.</p>
 </div></li>
@@ -56,24 +56,53 @@ Escreva só o que aconteceu nesta conversa. Se não tiver certeza, escreva &quot
 <section class="tela passo" id="passo-2"><header><span class="rotulo">Passo 2 de 2</span><h2 tabindex="-1">Limpa e continua</h2><p>A conversa nova começa leve e já sabe o que não adianta tentar.</p></header>
 <ol class="etapas">
 <li class="etapa"><div>
-<h3>Limpa a conversa</h3>
+<h3><span>Limpa a conversa</span></h3>
 <div class="copia pedido"><div><span>Claude Code</span><button type="button">Copiar</button></div><pre>/clear</pre></div>
 </div></li>
 <li class="etapa"><div>
-<h3>Cola o segundo pedido</h3>
+<h3><span>Cola o segundo pedido</span></h3>
 <div class="copia pedido"><div><span>Claude Code</span><button type="button">Copiar</button></div><pre>Leia o PASSAGEM.md, confira os arquivos atuais e continue do próximo passo. Não repita o que está marcado como FALHOU.</pre></div>
 <p class="certo">Ele tem que te dizer o próximo passo sem você explicar nada.</p>
 </div></li>
 </ol>
 <nav class="andar"><a class="botao" href="#passo-1">Voltar</a><a class="botao cheio" href="#fim">Funcionou!</a></nav></section>
-<section class="tela fim" id="fim"><h2 tabindex="-1">Recomeço <em>limpo</em></h2><p>Usa sempre que a conversa ficar longa ou o Claude insistir no mesmo erro.</p><p>Me conta no direct se ele parou de errar igual.</p><a class="botao cheio" href="https://ig.me/m/orafaelscosta">Contar no direct</a>
+<section class="tela fim" id="fim"><h2 tabindex="-1">Recomeço <em>limpo</em></h2><p>Usa sempre que a conversa ficar longa ou o Claude insistir no mesmo erro.</p><p>Me conta no direct se ele parou de errar igual.</p>
+<div class="captura" data-captura="recomeco">
+<span class="rotulo">PRÓXIMO PASSO · SISTEMA DELEGA</span>
+<h3>Quer ir além deste tutorial?</h3>
+<p>Escolha o seu momento para liberar o próximo passo certo e receber novos materiais práticos direto no seu contato:</p>
+<div class="cap-perfis" role="group" aria-label="Seu momento atual">
+  <button type="button" class="cap-perfil ativo" data-perfil="profissional">Uso IA no meu trabalho</button>
+  <button type="button" class="cap-perfil" data-perfil="empresa">Sou dono ou gestor de empresa</button>
+</div>
+<form class="cap-form" novalidate>
+  <input type="text" name="nome" placeholder="Seu nome" autocomplete="name" required>
+  <input type="tel" name="whatsapp" placeholder="WhatsApp com DDD" autocomplete="tel" required>
+  <input type="email" name="email" placeholder="Seu melhor e-mail" autocomplete="email" required>
+  <button type="submit" class="botao cheio">Liberar meu próximo passo</button>
+  <p class="cap-erro" hidden></p>
+</form>
+<div class="cap-oferta" data-oferta="profissional" hidden>
+  <span class="rotulo">PARA USO PROFISSIONAL</span>
+  <h4>Seu Primeiro Funcionário de IA</h4>
+  <p>Saia de pedidos soltos no chat e monte uma rotina estruturada que entrega trabalho pronto no seu padrão.</p>
+  <a class="botao cheio" href="../primeiro-funcionario/">Conhecer Seu Primeiro Funcionário de IA</a>
+</div>
+<div class="cap-oferta" data-oferta="empresa" hidden>
+  <span class="rotulo">IA EM PRODUÇÃO · PARA EMPRESAS</span>
+  <h4>Além do chat. Dentro da operação.</h4>
+  <p>Em até 30 dias, colocamos um processo crítico da sua empresa em produção supervisionada, integrada e mensurável.</p>
+  <a class="botao cheio" href="../ia-em-producao/">Fazer avaliação Workflow Fit (2 min)</a>
+</div>
+</div>
+<a class="botao" href="https://ig.me/m/orafaelscosta">Contar no direct</a>
 <div class="ajuda"><span class="rotulo">Pra quando precisar</span>
 <details><summary>Quero fazer isso com um comando só</summary><div>
-<p data-para="computador">Cola isto uma vez. Depois é só digitar <code>/passagem</code> antes de limpar a conversa:</p>
+<p data-para="computador">Cola isto uma vez. Depois é só digitar <button type="button" class="cod-copia" data-copiar="/passagem" aria-label="Copiar /passagem"><code>/passagem</code></button> antes de limpar a conversa:</p>
 <div class="copia pedido" data-para="computador"><div><span>Claude Code</span><button type="button">Copiar</button></div><pre>Crie uma skill pessoal chamada passagem, em ~/.claude/skills/passagem/SKILL.md, que só roda quando eu digitar /passagem.
 
 Ela cria ou atualiza o arquivo PASSAGEM.md na pasta do projeto com: o objetivo, onde paramos, o que mudou e em quais arquivos, o que falhou e por quê (cada tentativa marcada como FALHOU) e o próximo passo. Só o que aconteceu na conversa, sem senhas nem chaves de acesso.</pre></div>
-<p data-para="celular">No celular, a skill fica no projeto. Cola isto uma vez. Numa sessão nova, é só digitar <code>/passagem</code> antes de limpar a conversa:</p>
+<p data-para="celular">No celular, a skill fica no projeto. Cola isto uma vez. Numa sessão nova, é só digitar <button type="button" class="cod-copia" data-copiar="/passagem" aria-label="Copiar /passagem"><code>/passagem</code></button> antes de limpar a conversa:</p>
 <div class="copia pedido" data-para="celular"><div><span>Claude Code</span><button type="button">Copiar</button></div><pre>Crie uma skill do projeto chamada passagem, em .claude/skills/passagem/SKILL.md, que só roda quando eu digitar /passagem.
 
 Ela cria ou atualiza o arquivo PASSAGEM.md na pasta do projeto com: o objetivo, onde paramos, o que mudou e em quais arquivos, o que falhou e por quê (cada tentativa marcada como FALHOU) e o próximo passo. Só o que aconteceu na conversa, sem senhas nem chaves de acesso.

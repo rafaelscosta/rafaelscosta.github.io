@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="pt-BR" data-pagina="app" data-modo="lista" data-opcoes="mac windows">
+<html lang="pt-BR" data-pagina="app" data-modo="lista" data-leads="https://leads-delega.187.77.251.210.sslip.io/v1/leads" data-opcoes="mac windows">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -19,7 +19,7 @@
 <a class="nome" href="#inicio" aria-label="Sistema DELEGA, voltar ao início"><svg viewBox="0 0 42 42" fill="#C79A3B" aria-hidden="true"><path d="M7 0H42V42H35V7H7Z"/><path d="M29 14.5H8.6L3.8 19.8H13.8L16 22L1 37.7V41H7.2L20 27.8L22.5 29V38.8L29 33.2Z"/></svg><span>SISTEMA <em>DELEGA</em></span></a>
 <nav class="trilha" aria-label="Itens"><a href="#passo-1" aria-label="Item 1">1</a><a href="#passo-2" aria-label="Item 2">2</a><a href="#passo-3" aria-label="Item 3">3</a><a href="#passo-4" aria-label="Item 4">4</a><a href="#passo-5" aria-label="Item 5">5</a></nav>
 <button type="button" class="trocar"></button>
-<a class="perfil" href="https://instagram.com/orafaelscosta">@orafaelscosta</a>
+<a class="perfil" href="https://instagram.com/orafaelscosta?utm_source=instagram&amp;utm_medium=direct&amp;utm_campaign=app">@orafaelscosta</a>
 </div></div>
 <main class="folha">
 <section class="tela abertura" id="inicio">
@@ -27,12 +27,12 @@
 <h1 tabindex="-1">5 pedidos pra criar o seu <em>app</em></h1>
 <p>Você cola o pedido no Claude, ele monta o app e você instala com um clique direito. Escolhe por onde começar.</p>
 <div class="enviar"><p>Você vai fazer isso no computador. Manda a página pra lá:</p><small>Não dá no celular porque o app é instalado no programa do Claude no computador e roda na barra de menu.</small><button type="button" class="botao cheio" data-enviar>Mandar pro computador</button></div>
-<nav class="itens" aria-label="Escolha por onde começar"><a href="#passo-1"><span>1</span><b>Vigia o seu limite do Claude</b><small>O consumo fica na barra de menu, e o app avisa quando você chega em 50%, 75% e 90%.</small></a><a href="#passo-2"><span>2</span><b>Cria o seu cronômetro pomodoro</b><small>São 25 minutos de foco e 5 de pausa, contando na barra de menu.</small></a><a href="#passo-3"><span>3</span><b>Recebe lembretes na tela</b><small>O app avisa na hora certa das tarefas que se repetem toda semana.</small></a><a href="#passo-4"><span>4</span><b>Deixa suas respostas a um atalho</b><small>Uma janelinha abre por cima do WhatsApp ou do e-mail. Você clica na resposta e cola.</small></a><a href="#passo-5"><span>5</span><b>Renomeia uma pasta de fotos</b><small>As fotos saem de “IMG_4821” pra data, cliente e número. Você confere antes de mudar.</small></a></nav>
+<nav class="itens" aria-labelledby="itens-rotulo"><span class="rotulo" id="itens-rotulo">Escolhe um item pra abrir os códigos</span><a href="#passo-1"><span>1</span><b>Vigia o seu limite do Claude</b><small>O consumo fica na barra de menu, e o app avisa quando você chega em 50%, 75% e 90%.</small><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></a><a href="#passo-2"><span>2</span><b>Cria o seu cronômetro pomodoro</b><small>São 25 minutos de foco e 5 de pausa, contando na barra de menu.</small><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></a><a href="#passo-3"><span>3</span><b>Recebe lembretes na tela</b><small>O app avisa na hora certa das tarefas que se repetem toda semana.</small><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></a><a href="#passo-4"><span>4</span><b>Deixa suas respostas a um atalho</b><small>Uma janelinha abre por cima do WhatsApp ou do e-mail. Você clica na resposta e cola.</small><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></a><a href="#passo-5"><span>5</span><b>Renomeia uma pasta de fotos</b><small>As fotos saem de “IMG_4821” pra data, cliente e número. Você confere antes de mudar.</small><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></a></nav>
 </section>
 <section class="tela passo" id="passo-1"><header><span class="rotulo">1 de 5</span><h2 tabindex="-1">Vigia o seu limite do Claude</h2><p>O consumo fica na barra de menu, e o app avisa quando você chega em 50%, 75% e 90%.</p></header>
 <ol class="etapas">
 <li class="etapa"><div>
-<h3>Cola este pedido no Claude Code</h3>
+<h3><span>Cola este pedido no Claude Code</span></h3>
 <p>Serve pros planos Pro, Max e Ultra. Usa o Claude Code no terminal: é ele que informa o seu consumo pro app.</p>
 <div class="copia pedido"><div><span>Claude Code</span><button type="button">Copiar</button></div><pre>Configure a minha linha de status (statusLine, em ~/.claude/settings.json) pra guardar o meu consumo do plano num arquivo. Consulte a documentação oficial antes: https://code.claude.com/docs/en/statusline
 
@@ -46,7 +46,7 @@ Se eu já tiver uma linha de status, mantenha o que ela mostra e só acrescente 
 <p class="certo">Manda um “oi” pra ele. Quando a resposta chegar, as duas porcentagens aparecem embaixo da conversa.</p>
 </div></li>
 <li class="etapa"><div>
-<h3>Cola este no chat do Claude</h3>
+<h3><span>Cola este no chat do Claude</span></h3>
 <p>Abre o programa do Claude no computador e começa uma conversa nova.</p>
 <div class="copia"><div><span>Chat do Claude</span><button type="button">Copiar</button></div><pre>Crie um app na barra de menu (no Windows, na bandeja do sistema) que monitora o meu limite do Claude e me avisa quando eu chegar em 50%, 75% e 90%.
 
@@ -69,9 +69,9 @@ Como funciona:
 Ao abrir, peça as permissões de barra de menu, notificações e acesso total, que serve só pra ler esse arquivo. Não faça pedidos ao Claude de dentro do app. Tudo em português do Brasil.</pre></div>
 </div></li>
 <li class="etapa"><div>
-<h3>Instala com o clique direito</h3>
-<p>Clica com o botão direito no app que ele criou. Escolhe <code>Instalar como aplicativo</code> (em inglês, <code>Install as app</code>) e confirma.</p>
-<p>Abre o app e clica em <code>Permitir</code> nos pedidos que aparecerem.</p>
+<h3><span>Instala com o clique direito</span></h3>
+<p>Clica com o botão direito no app que ele criou. Escolhe <button type="button" class="cod-copia" data-copiar="Instalar como aplicativo" aria-label="Copiar Instalar como aplicativo"><code>Instalar como aplicativo</code></button> (em inglês, <button type="button" class="cod-copia" data-copiar="Install as app" aria-label="Copiar Install as app"><code>Install as app</code></button>) e confirma.</p>
+<p>Abre o app e clica em <button type="button" class="cod-copia" data-copiar="Permitir" aria-label="Copiar Permitir"><code>Permitir</code></button> nos pedidos que aparecerem.</p>
 <p class="aviso">O acesso total deixa o app abrir programas e ler, mudar ou apagar seus arquivos. A Anthropic não revisa esses apps. Só libera em app que você mesmo criou.</p>
 <p class="certo">O número do app bate com o que aparece embaixo da conversa no Claude Code.</p>
 </div></li>
@@ -81,9 +81,9 @@ Ao abrir, peça as permissões de barra de menu, notificações e acesso total, 
 <p>Ele atualiza quando você usa o Claude Code no terminal. Se você só usou o chat, manda um “oi” no Claude Code e espera um minuto.</p>
 </div></details>
 <details><summary>Não achei “Instalar como aplicativo”</summary><div>
-<p>Clica no nome do app, no topo, e olha também em <code>Detalhes</code> e em <code>Compartilhar</code>. Se não estiver lá, atualiza o Claude:</p>
-<p data-para="mac">No menu de cima, abre <code>Claude</code> e clica em <code>Verificar atualizações</code>.</p>
-<p data-para="windows">No botão <code>☰</code>, abre <code>Ajuda</code> e clica em <code>Verificar atualizações</code>.</p>
+<p>Clica no nome do app, no topo, e olha também em <button type="button" class="cod-copia" data-copiar="Detalhes" aria-label="Copiar Detalhes"><code>Detalhes</code></button> e em <button type="button" class="cod-copia" data-copiar="Compartilhar" aria-label="Copiar Compartilhar"><code>Compartilhar</code></button>. Se não estiver lá, atualiza o Claude:</p>
+<p data-para="mac">No menu de cima, abre <button type="button" class="cod-copia" data-copiar="Claude" aria-label="Copiar Claude"><code>Claude</code></button> e clica em <button type="button" class="cod-copia" data-copiar="Verificar atualizações" aria-label="Copiar Verificar atualizações"><code>Verificar atualizações</code></button>.</p>
+<p data-para="windows">No botão <button type="button" class="cod-copia" data-copiar="☰" aria-label="Copiar ☰"><code>☰</code></button>, abre <button type="button" class="cod-copia" data-copiar="Ajuda" aria-label="Copiar Ajuda"><code>Ajuda</code></button> e clica em <button type="button" class="cod-copia" data-copiar="Verificar atualizações" aria-label="Copiar Verificar atualizações"><code>Verificar atualizações</code></button>.</p>
 <p>No plano da empresa, quem administra a conta pode precisar liberar.</p>
 </div></details>
 <details><summary>O ícone ou o aviso não apareceu</summary><div>
@@ -95,7 +95,7 @@ Ao abrir, peça as permissões de barra de menu, notificações e acesso total, 
 <section class="tela passo" id="passo-2"><header><span class="rotulo">2 de 5</span><h2 tabindex="-1">Cria o seu cronômetro pomodoro</h2><p>São 25 minutos de foco e 5 de pausa, contando na barra de menu.</p></header>
 <ol class="etapas">
 <li class="etapa"><div>
-<h3>Cola este pedido no chat do Claude</h3>
+<h3><span>Cola este pedido no chat do Claude</span></h3>
 <p>Abre o programa do Claude no computador e começa uma conversa nova. Se quiser outros tempos, troca no pedido.</p>
 <div class="copia"><div><span>Chat do Claude</span><button type="button">Copiar</button></div><pre>Crie um cronômetro pomodoro na barra de menu (no Windows, na bandeja do sistema).
 
@@ -114,17 +114,17 @@ Como funciona:
 Ao abrir, peça só as permissões de barra de menu e notificações. Não peça acesso total. Não faça pedidos ao Claude de dentro do app. Tudo em português do Brasil, com visual limpo.</pre></div>
 </div></li>
 <li class="etapa"><div>
-<h3>Instala com o clique direito</h3>
-<p>Clica com o botão direito no app que ele criou. Escolhe <code>Instalar como aplicativo</code> (em inglês, <code>Install as app</code>) e confirma.</p>
-<p>Abre o app e clica em <code>Permitir</code> pra barra de menu e pras notificações.</p>
+<h3><span>Instala com o clique direito</span></h3>
+<p>Clica com o botão direito no app que ele criou. Escolhe <button type="button" class="cod-copia" data-copiar="Instalar como aplicativo" aria-label="Copiar Instalar como aplicativo"><code>Instalar como aplicativo</code></button> (em inglês, <button type="button" class="cod-copia" data-copiar="Install as app" aria-label="Copiar Install as app"><code>Install as app</code></button>) e confirma.</p>
+<p>Abre o app e clica em <button type="button" class="cod-copia" data-copiar="Permitir" aria-label="Copiar Permitir"><code>Permitir</code></button> pra barra de menu e pras notificações.</p>
 <p class="certo">Clica no botão de teste. O aviso aparece na tela, e o ícone fica na barra mesmo com a janela fechada.</p>
 </div></li>
 </ol>
 <div class="ajuda"><span class="rotulo">Travou aqui?</span>
 <details><summary>Não achei “Instalar como aplicativo”</summary><div>
-<p>Clica no nome do app, no topo, e olha também em <code>Detalhes</code> e em <code>Compartilhar</code>. Se não estiver lá, atualiza o Claude:</p>
-<p data-para="mac">No menu de cima, abre <code>Claude</code> e clica em <code>Verificar atualizações</code>.</p>
-<p data-para="windows">No botão <code>☰</code>, abre <code>Ajuda</code> e clica em <code>Verificar atualizações</code>.</p>
+<p>Clica no nome do app, no topo, e olha também em <button type="button" class="cod-copia" data-copiar="Detalhes" aria-label="Copiar Detalhes"><code>Detalhes</code></button> e em <button type="button" class="cod-copia" data-copiar="Compartilhar" aria-label="Copiar Compartilhar"><code>Compartilhar</code></button>. Se não estiver lá, atualiza o Claude:</p>
+<p data-para="mac">No menu de cima, abre <button type="button" class="cod-copia" data-copiar="Claude" aria-label="Copiar Claude"><code>Claude</code></button> e clica em <button type="button" class="cod-copia" data-copiar="Verificar atualizações" aria-label="Copiar Verificar atualizações"><code>Verificar atualizações</code></button>.</p>
+<p data-para="windows">No botão <button type="button" class="cod-copia" data-copiar="☰" aria-label="Copiar ☰"><code>☰</code></button>, abre <button type="button" class="cod-copia" data-copiar="Ajuda" aria-label="Copiar Ajuda"><code>Ajuda</code></button> e clica em <button type="button" class="cod-copia" data-copiar="Verificar atualizações" aria-label="Copiar Verificar atualizações"><code>Verificar atualizações</code></button>.</p>
 </div></details>
 <details><summary>O ícone ou o aviso não apareceu</summary><div>
 <p>Cola isto na mesma conversa. Depois fecha o app de vez e abre de novo.</p>
@@ -135,7 +135,7 @@ Ao abrir, peça só as permissões de barra de menu e notificações. Não peça
 <section class="tela passo" id="passo-3"><header><span class="rotulo">3 de 5</span><h2 tabindex="-1">Recebe lembretes na tela</h2><p>O app avisa na hora certa das tarefas que se repetem toda semana.</p></header>
 <ol class="etapas">
 <li class="etapa"><div>
-<h3>Troca os lembretes e cola no chat</h3>
+<h3><span>Troca os lembretes e cola no chat</span></h3>
 <p>Abre o programa do Claude no computador e começa uma conversa nova.</p>
 <div class="copia"><div><span>Chat do Claude</span><button type="button">Copiar</button></div><pre>Crie um app de lembretes na barra de menu (no Windows, na bandeja do sistema).
 
@@ -157,18 +157,18 @@ Como funciona:
 Ao abrir, peça só as permissões de barra de menu e notificações. Não peça acesso total. Não faça pedidos ao Claude de dentro do app. Tudo em português do Brasil.</pre></div>
 </div></li>
 <li class="etapa"><div>
-<h3>Instala com o clique direito</h3>
-<p>Clica com o botão direito no app que ele criou. Escolhe <code>Instalar como aplicativo</code> (em inglês, <code>Install as app</code>) e confirma.</p>
-<p>Abre o app e clica em <code>Permitir</code> pra barra de menu e pras notificações.</p>
+<h3><span>Instala com o clique direito</span></h3>
+<p>Clica com o botão direito no app que ele criou. Escolhe <button type="button" class="cod-copia" data-copiar="Instalar como aplicativo" aria-label="Copiar Instalar como aplicativo"><code>Instalar como aplicativo</code></button> (em inglês, <button type="button" class="cod-copia" data-copiar="Install as app" aria-label="Copiar Install as app"><code>Install as app</code></button>) e confirma.</p>
+<p>Abre o app e clica em <button type="button" class="cod-copia" data-copiar="Permitir" aria-label="Copiar Permitir"><code>Permitir</code></button> pra barra de menu e pras notificações.</p>
 <p class="certo">Clica no botão de teste. Se o aviso aparecer na tela, tá funcionando.</p>
 <p>Ele só avisa enquanto tá aberto. Ligou o computador, abre o app e pode fechar a janela.</p>
 </div></li>
 </ol>
 <div class="ajuda"><span class="rotulo">Travou aqui?</span>
 <details><summary>Não achei “Instalar como aplicativo”</summary><div>
-<p>Clica no nome do app, no topo, e olha também em <code>Detalhes</code> e em <code>Compartilhar</code>. Se não estiver lá, atualiza o Claude:</p>
-<p data-para="mac">No menu de cima, abre <code>Claude</code> e clica em <code>Verificar atualizações</code>.</p>
-<p data-para="windows">No botão <code>☰</code>, abre <code>Ajuda</code> e clica em <code>Verificar atualizações</code>.</p>
+<p>Clica no nome do app, no topo, e olha também em <button type="button" class="cod-copia" data-copiar="Detalhes" aria-label="Copiar Detalhes"><code>Detalhes</code></button> e em <button type="button" class="cod-copia" data-copiar="Compartilhar" aria-label="Copiar Compartilhar"><code>Compartilhar</code></button>. Se não estiver lá, atualiza o Claude:</p>
+<p data-para="mac">No menu de cima, abre <button type="button" class="cod-copia" data-copiar="Claude" aria-label="Copiar Claude"><code>Claude</code></button> e clica em <button type="button" class="cod-copia" data-copiar="Verificar atualizações" aria-label="Copiar Verificar atualizações"><code>Verificar atualizações</code></button>.</p>
+<p data-para="windows">No botão <button type="button" class="cod-copia" data-copiar="☰" aria-label="Copiar ☰"><code>☰</code></button>, abre <button type="button" class="cod-copia" data-copiar="Ajuda" aria-label="Copiar Ajuda"><code>Ajuda</code></button> e clica em <button type="button" class="cod-copia" data-copiar="Verificar atualizações" aria-label="Copiar Verificar atualizações"><code>Verificar atualizações</code></button>.</p>
 </div></details>
 <details><summary>O ícone ou o aviso não apareceu</summary><div>
 <p>Cola isto na mesma conversa. Depois fecha o app de vez e abre de novo.</p>
@@ -179,7 +179,7 @@ Ao abrir, peça só as permissões de barra de menu e notificações. Não peça
 <section class="tela passo" id="passo-4"><header><span class="rotulo">4 de 5</span><h2 tabindex="-1">Deixa suas respostas a um atalho</h2><p>Uma janelinha abre por cima do WhatsApp ou do e-mail. Você clica na resposta e cola.</p></header>
 <ol class="etapas">
 <li class="etapa"><div>
-<h3>Troca as respostas e cola no chat</h3>
+<h3><span>Troca as respostas e cola no chat</span></h3>
 <p>Abre o programa do Claude no computador e começa uma conversa nova.</p>
 <div class="copia"><div><span>Chat do Claude</span><button type="button">Copiar</button></div><pre>Crie um app com as minhas respostas prontas, numa janela pequena que flutua por cima dos outros programas.
 
@@ -200,17 +200,17 @@ Como funciona:
 Ao abrir, peça só as permissões de atalho de teclado e de flutuar sobre outras janelas. Não peça acesso total. Não faça pedidos ao Claude de dentro do app. Tudo em português do Brasil.</pre></div>
 </div></li>
 <li class="etapa"><div>
-<h3>Instala com o clique direito</h3>
-<p>Clica com o botão direito no app que ele criou. Escolhe <code>Instalar como aplicativo</code> (em inglês, <code>Install as app</code>) e confirma.</p>
-<p>Abre o app e clica em <code>Permitir</code> pro atalho e pra janela flutuante.</p>
+<h3><span>Instala com o clique direito</span></h3>
+<p>Clica com o botão direito no app que ele criou. Escolhe <button type="button" class="cod-copia" data-copiar="Instalar como aplicativo" aria-label="Copiar Instalar como aplicativo"><code>Instalar como aplicativo</code></button> (em inglês, <button type="button" class="cod-copia" data-copiar="Install as app" aria-label="Copiar Install as app"><code>Install as app</code></button>) e confirma.</p>
+<p>Abre o app e clica em <button type="button" class="cod-copia" data-copiar="Permitir" aria-label="Copiar Permitir"><code>Permitir</code></button> pro atalho e pra janela flutuante.</p>
 <p class="certo">Abre outro programa e aperta o atalho. A janelinha aparece por cima, e o texto que você clicar cola com Cmd+V no Mac ou Ctrl+V no Windows.</p>
 </div></li>
 </ol>
 <div class="ajuda"><span class="rotulo">Travou aqui?</span>
 <details><summary>Não achei “Instalar como aplicativo”</summary><div>
-<p>Clica no nome do app, no topo, e olha também em <code>Detalhes</code> e em <code>Compartilhar</code>. Se não estiver lá, atualiza o Claude:</p>
-<p data-para="mac">No menu de cima, abre <code>Claude</code> e clica em <code>Verificar atualizações</code>.</p>
-<p data-para="windows">No botão <code>☰</code>, abre <code>Ajuda</code> e clica em <code>Verificar atualizações</code>.</p>
+<p>Clica no nome do app, no topo, e olha também em <button type="button" class="cod-copia" data-copiar="Detalhes" aria-label="Copiar Detalhes"><code>Detalhes</code></button> e em <button type="button" class="cod-copia" data-copiar="Compartilhar" aria-label="Copiar Compartilhar"><code>Compartilhar</code></button>. Se não estiver lá, atualiza o Claude:</p>
+<p data-para="mac">No menu de cima, abre <button type="button" class="cod-copia" data-copiar="Claude" aria-label="Copiar Claude"><code>Claude</code></button> e clica em <button type="button" class="cod-copia" data-copiar="Verificar atualizações" aria-label="Copiar Verificar atualizações"><code>Verificar atualizações</code></button>.</p>
+<p data-para="windows">No botão <button type="button" class="cod-copia" data-copiar="☰" aria-label="Copiar ☰"><code>☰</code></button>, abre <button type="button" class="cod-copia" data-copiar="Ajuda" aria-label="Copiar Ajuda"><code>Ajuda</code></button> e clica em <button type="button" class="cod-copia" data-copiar="Verificar atualizações" aria-label="Copiar Verificar atualizações"><code>Verificar atualizações</code></button>.</p>
 </div></details>
 <details><summary>O atalho não funciona</summary><div>
 <p>Cola isto na mesma conversa. Depois fecha o app de vez e abre de novo.</p>
@@ -221,7 +221,7 @@ Ao abrir, peça só as permissões de atalho de teclado e de flutuar sobre outra
 <section class="tela passo" id="passo-5"><header><span class="rotulo">5 de 5</span><h2 tabindex="-1">Renomeia uma pasta de fotos</h2><p>As fotos saem de “IMG_4821” pra data, cliente e número. Você confere antes de mudar.</p></header>
 <ol class="etapas">
 <li class="etapa"><div>
-<h3>Troca o exemplo e cola no chat</h3>
+<h3><span>Troca o exemplo e cola no chat</span></h3>
 <p>Abre o programa do Claude no computador e começa uma conversa nova.</p>
 <div class="copia"><div><span>Chat do Claude</span><button type="button">Copiar</button></div><pre>Crie um app que renomeia as fotos de uma pasta.
 
@@ -240,44 +240,73 @@ Como funciona:
 Ao abrir, peça a permissão de acesso total e explique que ela serve só pra ler e renomear as fotos da pasta que eu escolher. Não faça pedidos ao Claude de dentro do app. Tudo em português do Brasil.</pre></div>
 </div></li>
 <li class="etapa"><div>
-<h3>Instala com o clique direito</h3>
-<p>Clica com o botão direito no app que ele criou. Escolhe <code>Instalar como aplicativo</code> (em inglês, <code>Install as app</code>) e confirma.</p>
-<p>Abre o app e clica em <code>Permitir</code>.</p>
+<h3><span>Instala com o clique direito</span></h3>
+<p>Clica com o botão direito no app que ele criou. Escolhe <button type="button" class="cod-copia" data-copiar="Instalar como aplicativo" aria-label="Copiar Instalar como aplicativo"><code>Instalar como aplicativo</code></button> (em inglês, <button type="button" class="cod-copia" data-copiar="Install as app" aria-label="Copiar Install as app"><code>Install as app</code></button>) e confirma.</p>
+<p>Abre o app e clica em <button type="button" class="cod-copia" data-copiar="Permitir" aria-label="Copiar Permitir"><code>Permitir</code></button>.</p>
 <p class="aviso">O acesso total deixa o app abrir programas e ler, mudar ou apagar seus arquivos. A Anthropic não revisa esses apps. Só libera em app que você mesmo criou.</p>
 </div></li>
 <li class="etapa"><div>
-<h3>Testa numa cópia da pasta</h3>
+<h3><span>Testa numa cópia da pasta</span></h3>
 <p class="aviso">Faz uma cópia da pasta e usa a cópia no primeiro teste. Se algo sair errado, as suas fotos continuam inteiras.</p>
 <p class="certo">Os nomes mudaram, a quantidade de fotos é a mesma e o “Desfazer” traz os nomes antigos de volta.</p>
 </div></li>
 </ol>
 <div class="ajuda"><span class="rotulo">Travou aqui?</span>
 <details><summary>Não achei “Instalar como aplicativo”</summary><div>
-<p>Clica no nome do app, no topo, e olha também em <code>Detalhes</code> e em <code>Compartilhar</code>. Se não estiver lá, atualiza o Claude:</p>
-<p data-para="mac">No menu de cima, abre <code>Claude</code> e clica em <code>Verificar atualizações</code>.</p>
-<p data-para="windows">No botão <code>☰</code>, abre <code>Ajuda</code> e clica em <code>Verificar atualizações</code>.</p>
+<p>Clica no nome do app, no topo, e olha também em <button type="button" class="cod-copia" data-copiar="Detalhes" aria-label="Copiar Detalhes"><code>Detalhes</code></button> e em <button type="button" class="cod-copia" data-copiar="Compartilhar" aria-label="Copiar Compartilhar"><code>Compartilhar</code></button>. Se não estiver lá, atualiza o Claude:</p>
+<p data-para="mac">No menu de cima, abre <button type="button" class="cod-copia" data-copiar="Claude" aria-label="Copiar Claude"><code>Claude</code></button> e clica em <button type="button" class="cod-copia" data-copiar="Verificar atualizações" aria-label="Copiar Verificar atualizações"><code>Verificar atualizações</code></button>.</p>
+<p data-para="windows">No botão <button type="button" class="cod-copia" data-copiar="☰" aria-label="Copiar ☰"><code>☰</code></button>, abre <button type="button" class="cod-copia" data-copiar="Ajuda" aria-label="Copiar Ajuda"><code>Ajuda</code></button> e clica em <button type="button" class="cod-copia" data-copiar="Verificar atualizações" aria-label="Copiar Verificar atualizações"><code>Verificar atualizações</code></button>.</p>
 </div></details>
 <details><summary>O app não consegue abrir a pasta</summary><div>
-<p>Confere se o acesso total tá ligado: com o app aberto, vai no Claude em <code>Arquivo</code>, <code>Aplicativos</code>, escolhe o app e abre <code>Permissões</code>. No Windows, <code>Arquivo</code> fica no botão <code>☰</code>.</p>
+<p>Confere se o acesso total tá ligado: com o app aberto, vai no Claude em <button type="button" class="cod-copia" data-copiar="Arquivo" aria-label="Copiar Arquivo"><code>Arquivo</code></button>, <button type="button" class="cod-copia" data-copiar="Aplicativos" aria-label="Copiar Aplicativos"><code>Aplicativos</code></button>, escolhe o app e abre <button type="button" class="cod-copia" data-copiar="Permissões" aria-label="Copiar Permissões"><code>Permissões</code></button>. No Windows, <button type="button" class="cod-copia" data-copiar="Arquivo" aria-label="Copiar Arquivo"><code>Arquivo</code></button> fica no botão <button type="button" class="cod-copia" data-copiar="☰" aria-label="Copiar ☰"><code>☰</code></button>.</p>
 <p>No plano Team ou Enterprise, quem administra a conta precisa liberar o acesso total.</p>
 </div></details>
 </div>
 <nav class="andar"><a class="botao" href="#inicio">Lista</a><a class="botao cheio" href="#fim">Pronto!</a></nav></section>
-<section class="tela fim" id="fim"><h2 tabindex="-1">Seu app tá <em>instalado</em></h2><p>Quer mudar alguma coisa? Pede na mesma conversa. O app atualiza e pede as permissões de novo.</p><p>Me conta no direct qual você criou primeiro.</p><a class="botao cheio" href="https://ig.me/m/orafaelscosta">Contar no direct</a>
+<section class="tela fim" id="fim"><h2 tabindex="-1">Seu app tá <em>instalado</em></h2><p>Quer mudar alguma coisa? Pede na mesma conversa. O app atualiza e pede as permissões de novo.</p><p>Me conta no direct qual você criou primeiro.</p>
+<div class="captura" data-captura="app">
+<span class="rotulo">PRÓXIMO PASSO · SISTEMA DELEGA</span>
+<h3>Quer ir além deste tutorial?</h3>
+<p>Escolha o seu momento para liberar o próximo passo certo e receber novos materiais práticos direto no seu contato:</p>
+<div class="cap-perfis" role="group" aria-label="Seu momento atual">
+  <button type="button" class="cap-perfil ativo" data-perfil="profissional">Uso IA no meu trabalho</button>
+  <button type="button" class="cap-perfil" data-perfil="empresa">Sou dono ou gestor de empresa</button>
+</div>
+<form class="cap-form" novalidate>
+  <input type="text" name="nome" placeholder="Seu nome" autocomplete="name" required>
+  <input type="tel" name="whatsapp" placeholder="WhatsApp com DDD" autocomplete="tel" required>
+  <input type="email" name="email" placeholder="Seu melhor e-mail" autocomplete="email" required>
+  <button type="submit" class="botao cheio">Liberar meu próximo passo</button>
+  <p class="cap-erro" hidden></p>
+</form>
+<div class="cap-oferta" data-oferta="profissional" hidden>
+  <span class="rotulo">PARA USO PROFISSIONAL</span>
+  <h4>Seu Primeiro Funcionário de IA</h4>
+  <p>Saia de pedidos soltos no chat e monte uma rotina estruturada que entrega trabalho pronto no seu padrão.</p>
+  <a class="botao cheio" href="../primeiro-funcionario/">Conhecer Seu Primeiro Funcionário de IA</a>
+</div>
+<div class="cap-oferta" data-oferta="empresa" hidden>
+  <span class="rotulo">IA EM PRODUÇÃO · PARA EMPRESAS</span>
+  <h4>Além do chat. Dentro da operação.</h4>
+  <p>Em até 30 dias, colocamos um processo crítico da sua empresa em produção supervisionada, integrada e mensurável.</p>
+  <a class="botao cheio" href="../ia-em-producao/">Fazer avaliação Workflow Fit (2 min)</a>
+</div>
+</div>
+<a class="botao" href="https://ig.me/m/orafaelscosta">Contar no direct</a>
 <div class="ajuda"><span class="rotulo">Pra quando precisar</span>
 <details><summary>Onde o app foi parar</summary><div>
-<p data-para="mac">Procura o nome dele no Spotlight (Cmd+Espaço). Pra deixar no Dock, clica com o botão direito no ícone, vai em <code>Opções</code> e escolhe <code>Manter no Dock</code>.</p>
-<p data-para="windows">Abre o menu Iniciar e procura a pasta <code>Claude Apps</code>. Também fica um atalho na área de trabalho.</p>
+<p data-para="mac">Procura o nome dele no Spotlight (Cmd+Espaço). Pra deixar no Dock, clica com o botão direito no ícone, vai em <button type="button" class="cod-copia" data-copiar="Opções" aria-label="Copiar Opções"><code>Opções</code></button> e escolhe <button type="button" class="cod-copia" data-copiar="Manter no Dock" aria-label="Copiar Manter no Dock"><code>Manter no Dock</code></button>.</p>
+<p data-para="windows">Abre o menu Iniciar e procura a pasta <button type="button" class="cod-copia" data-copiar="Claude Apps" aria-label="Copiar Claude Apps"><code>Claude Apps</code></button>. Também fica um atalho na área de trabalho.</p>
 </div></details>
 <details><summary>O app não abre</summary><div>
 <p>Ele precisa de internet e da sua conta conectada no programa do Claude. Abre o Claude, confere se você tá na sua conta e tenta de novo.</p>
 </div></details>
 <details><summary>O Claude não monta o app</summary><div>
-<p>No Claude, abre <code>Configurações</code>, depois <code>Capacidades</code>, e liga <code>Criar e editar arquivos</code>. Em algumas contas o nome é “execução de código em nuvem e criação de arquivos”.</p>
+<p>No Claude, abre <button type="button" class="cod-copia" data-copiar="Configurações" aria-label="Copiar Configurações"><code>Configurações</code></button>, depois <button type="button" class="cod-copia" data-copiar="Capacidades" aria-label="Copiar Capacidades"><code>Capacidades</code></button>, e liga <button type="button" class="cod-copia" data-copiar="Criar e editar arquivos" aria-label="Copiar Criar e editar arquivos"><code>Criar e editar arquivos</code></button>. Em algumas contas o nome é “execução de código em nuvem e criação de arquivos”.</p>
 <p>Criar e mudar o app gasta o limite do seu plano. Se o limite acabou, espera renovar.</p>
 </div></details>
 <details><summary>Quero tirar um app</summary><div>
-<p>No Claude, vai em <code>Arquivo</code>, depois <code>Aplicativos</code>, escolhe o app e clica em <code>Desinstalar</code>. No Windows, <code>Arquivo</code> fica no botão <code>☰</code>.</p>
+<p>No Claude, vai em <button type="button" class="cod-copia" data-copiar="Arquivo" aria-label="Copiar Arquivo"><code>Arquivo</code></button>, depois <button type="button" class="cod-copia" data-copiar="Aplicativos" aria-label="Copiar Aplicativos"><code>Aplicativos</code></button>, escolhe o app e clica em <button type="button" class="cod-copia" data-copiar="Desinstalar" aria-label="Copiar Desinstalar"><code>Desinstalar</code></button>. No Windows, <button type="button" class="cod-copia" data-copiar="Arquivo" aria-label="Copiar Arquivo"><code>Arquivo</code></button> fica no botão <button type="button" class="cod-copia" data-copiar="☰" aria-label="Copiar ☰"><code>☰</code></button>.</p>
 <p>Se for o app do limite, cola também isto no Claude Code:</p>
 <div class="copia pedido"><div><span>Claude Code</span><button type="button">Copiar</button></div><pre>Tire da minha linha de status a parte que salva o meu consumo em ~/.claude/limite.json e apague esse arquivo. Mantenha o resto da linha de status como está.</pre></div>
 </div></details>

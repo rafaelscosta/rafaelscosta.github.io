@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="pt-BR" data-pagina="plugin" data-modo="passos">
+<html lang="pt-BR" data-pagina="plugin" data-modo="passos" data-leads="https://leads-delega.187.77.251.210.sslip.io/v1/leads">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -18,7 +18,7 @@
 <div class="topo"><div class="folha">
 <a class="nome" href="#inicio" aria-label="Sistema DELEGA, voltar ao início"><svg viewBox="0 0 42 42" fill="#C79A3B" aria-hidden="true"><path d="M7 0H42V42H35V7H7Z"/><path d="M29 14.5H8.6L3.8 19.8H13.8L16 22L1 37.7V41H7.2L20 27.8L22.5 29V38.8L29 33.2Z"/></svg><span>SISTEMA <em>DELEGA</em></span></a>
 <nav class="trilha" aria-label="Passos"><a href="#passo-1" aria-label="Passo 1">1</a><a href="#passo-2" aria-label="Passo 2">2</a></nav>
-<a class="perfil" href="https://instagram.com/orafaelscosta">@orafaelscosta</a>
+<a class="perfil" href="https://instagram.com/orafaelscosta?utm_source=instagram&amp;utm_medium=direct&amp;utm_campaign=plugin">@orafaelscosta</a>
 </div></div>
 <main class="folha">
 <section class="tela abertura" id="inicio">
@@ -27,15 +27,15 @@
 <p>O plugin oficial da Anthropic lê o seu projeto e sugere o que vale instalar. São 2 passos, é só copiar e colar.</p>
 <div class="enviar"><p>Você vai fazer isso no computador. Manda a página pra lá:</p><small>Não dá no celular porque o comando /plugin não funciona no app do celular, só no Claude Code do computador.</small><button type="button" class="botao cheio" data-enviar>Mandar pro computador</button></div>
 <div class="comecar"><div class="um"><a class="botao cheio" href="#passo-1">Começar</a></div></div>
-<p class="precisa">Você precisa do Claude Code. <a href="https://code.claude.com/docs/pt/setup" target="_blank" rel="noopener">Ainda não tenho</a></p>
+<p class="precisa">Você precisa do Claude Code. <a href="https://code.claude.com/docs/pt/setup?utm_source=instagram&amp;utm_medium=direct&amp;utm_campaign=plugin" target="_blank" rel="noopener">Ainda não tenho</a></p>
 </section>
 <section class="tela passo" id="passo-1"><header><span class="rotulo">Passo 1 de 2</span><h2 tabindex="-1">Instala o plugin</h2><p>É grátis e é da própria Anthropic.</p></header>
 <ol class="etapas uma">
 <li class="etapa"><div>
-<h3>Cola no Claude Code</h3>
+<h3><span>Cola no Claude Code</span></h3>
 <div class="copia pedido"><div><span>Claude Code</span><button type="button">Copiar</button></div><pre>/plugin install claude-code-setup@claude-plugins-official</pre></div>
-<p>Se ele perguntar onde instalar, escolhe a opção pra você (user). Se ele avisar que precisa recarregar, digita <code>/reload-plugins</code>.</p>
-<p class="certo">Digita <code>/plugin</code> e procura o <code>claude-code-setup</code> nos instalados.</p>
+<p>Se ele perguntar onde instalar, escolhe a opção pra você (user). Se ele avisar que precisa recarregar, digita <button type="button" class="cod-copia" data-copiar="/reload-plugins" aria-label="Copiar /reload-plugins"><code>/reload-plugins</code></button>.</p>
+<p class="certo">Digita <button type="button" class="cod-copia" data-copiar="/plugin" aria-label="Copiar /plugin"><code>/plugin</code></button> e procura o <button type="button" class="cod-copia" data-copiar="claude-code-setup" aria-label="Copiar claude-code-setup"><code>claude-code-setup</code></button> nos instalados.</p>
 </div></li>
 </ol>
 <div class="ajuda"><span class="rotulo">Travou aqui?</span>
@@ -48,23 +48,52 @@
 <section class="tela passo" id="passo-2"><header><span class="rotulo">Passo 2 de 2</span><h2 tabindex="-1">Pede a recomendação</h2><p>Ele só lê e sugere. Quem decide o que instalar é você.</p></header>
 <ol class="etapas">
 <li class="etapa"><div>
-<h3>Abre o Claude na pasta do projeto e cola</h3>
+<h3><span>Abre o Claude na pasta do projeto e cola</span></h3>
 <div class="copia pedido"><div><span>Claude Code</span><button type="button">Copiar</button></div><pre>Analise este projeto com o claude-code-setup e me recomende as automações que fazem sentido pra ele.
 
 Responda em português simples. Pra cada sugestão, diga o que ela resolve aqui, se é grátis e se eu realmente preciso dela.</pre></div>
 </div></li>
 <li class="etapa"><div>
-<h3>Instala só a primeira</h3>
+<h3><span>Instala só a primeira</span></h3>
 <div class="copia pedido"><div><span>Claude Code</span><button type="button">Copiar</button></div><pre>Instale só a sugestão mais útil. Antes, me explique o que vai mudar e como desfazer.</pre></div>
 <p>Usa por uns dias antes de instalar a próxima.</p>
 </div></li>
 <li class="etapa"><div>
-<h3>Limpa o que sobra</h3>
+<h3><span>Limpa o que sobra</span></h3>
 <div class="copia pedido"><div><span>Claude Code</span><button type="button">Copiar</button></div><pre>Liste as skills, os plugins e os conectores que eu já tenho e diga quais este projeto não usa. Não remova nada sem eu aprovar.</pre></div>
 </div></li>
 </ol>
 <nav class="andar"><a class="botao" href="#passo-1">Voltar</a><a class="botao cheio" href="#fim">Pronto!</a></nav></section>
-<section class="tela fim" id="fim"><h2 tabindex="-1">Menos plugin, Claude <em>melhor</em></h2><p>Repete o pedido quando começar um projeto novo.</p><p>Me conta no direct o que ele indicou.</p><a class="botao cheio" href="https://ig.me/m/orafaelscosta">Contar no direct</a>
+<section class="tela fim" id="fim"><h2 tabindex="-1">Menos plugin, Claude <em>melhor</em></h2><p>Repete o pedido quando começar um projeto novo.</p><p>Me conta no direct o que ele indicou.</p>
+<div class="captura" data-captura="plugin">
+<span class="rotulo">PRÓXIMO PASSO · SISTEMA DELEGA</span>
+<h3>Quer ir além deste tutorial?</h3>
+<p>Escolha o seu momento para liberar o próximo passo certo e receber novos materiais práticos direto no seu contato:</p>
+<div class="cap-perfis" role="group" aria-label="Seu momento atual">
+  <button type="button" class="cap-perfil ativo" data-perfil="profissional">Uso IA no meu trabalho</button>
+  <button type="button" class="cap-perfil" data-perfil="empresa">Sou dono ou gestor de empresa</button>
+</div>
+<form class="cap-form" novalidate>
+  <input type="text" name="nome" placeholder="Seu nome" autocomplete="name" required>
+  <input type="tel" name="whatsapp" placeholder="WhatsApp com DDD" autocomplete="tel" required>
+  <input type="email" name="email" placeholder="Seu melhor e-mail" autocomplete="email" required>
+  <button type="submit" class="botao cheio">Liberar meu próximo passo</button>
+  <p class="cap-erro" hidden></p>
+</form>
+<div class="cap-oferta" data-oferta="profissional" hidden>
+  <span class="rotulo">PARA USO PROFISSIONAL</span>
+  <h4>Seu Primeiro Funcionário de IA</h4>
+  <p>Saia de pedidos soltos no chat e monte uma rotina estruturada que entrega trabalho pronto no seu padrão.</p>
+  <a class="botao cheio" href="../primeiro-funcionario/">Conhecer Seu Primeiro Funcionário de IA</a>
+</div>
+<div class="cap-oferta" data-oferta="empresa" hidden>
+  <span class="rotulo">IA EM PRODUÇÃO · PARA EMPRESAS</span>
+  <h4>Além do chat. Dentro da operação.</h4>
+  <p>Em até 30 dias, colocamos um processo crítico da sua empresa em produção supervisionada, integrada e mensurável.</p>
+  <a class="botao cheio" href="../ia-em-producao/">Fazer avaliação Workflow Fit (2 min)</a>
+</div>
+</div>
+<a class="botao" href="https://ig.me/m/orafaelscosta">Contar no direct</a>
 <a class="botao" href="#passo-2">Voltar ao passo 2</a></section>
 </main>
 <script src="../base.js"></script>
