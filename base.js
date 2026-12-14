@@ -68,10 +68,30 @@
   mostrar(pedida(), false);
   addEventListener('load', () => scrollTo(0, 0));
 
+  // endereços e `códigos` no texto: tocar copia; o aviso aparece no alto (e é lido por quem usa leitor de tela)
+  const aviso = document.createElement('div');
+  aviso.className = 'copiado'; aviso.setAttribute('role', 'status'); aviso.setAttribute('aria-live', 'polite');
+  document.body.append(aviso);
+  let some = 0;
+  const avisarCopiado = (texto, ms = 1600) => {
+    aviso.textContent = texto; aviso.classList.add('on');
+    clearTimeout(some); some = setTimeout(() => aviso.classList.remove('on'), ms);
+  };
+  // o pedido inteiro; com parte de trocar, os colchetes vêm junto ([seu nicho]) e o aviso pede para trocar
   todos('.copia').forEach((c) => {
     const b = c.querySelector('button');
-    b.addEventListener('click', async () => avisar(b, (await copiar(c.querySelector('pre').textContent.trim())) ? 'Copiado' : 'Segura e copia'));
+    b.addEventListener('click', async () => {
+      const ok = await copiar(c.querySelector('pre').textContent.trim());
+      avisar(b, ok ? 'Copiado' : 'Segura e copia');
+      if (ok && c.hasAttribute('data-troca')) avisarCopiado('Copiado. Troque as partes marcadas', 3200);
+    });
   });
+  todos('[data-copiar]').forEach((b) => b.addEventListener('click', async () => {
+    const ok = await copiar(b.dataset.copiar);
+    b.classList.toggle('ok', ok);
+    setTimeout(() => b.classList.remove('ok'), 900);
+    avisarCopiado(ok ? 'Copiado' : 'Segura e copia');
+  }));
 
   const enviar = document.querySelector('[data-enviar]');
   enviar?.addEventListener('click', async () => {
