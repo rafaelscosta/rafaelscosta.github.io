@@ -158,8 +158,18 @@
         const processo = String(fd.get('processo') || '').trim();
         const equipe = String(fd.get('equipe') || '').trim();
         const momento = String(fd.get('momento') || '').trim();
-        if (!email && whatsapp.replace(/\D/g, '').length < 8) {
-          if (erroEl) { erroEl.textContent = 'Preencha seu WhatsApp com DDD ou seu e-mail.'; erroEl.hidden = false; }
+        const digitos = whatsapp.replace(/\D/g, '');
+        const emailOk = /^[A-Za-z0-9._%+-]+@[A-Za-z0-9.-]+\.[A-Za-z]{2,}$/.test(email);
+        if (email && !emailOk) {
+          if (erroEl) { erroEl.textContent = 'Confira o seu e-mail (ex.: nome@dominio.com).'; erroEl.hidden = false; }
+          return;
+        }
+        if (digitos.length > 0 && digitos.length < 10) {
+          if (erroEl) { erroEl.textContent = 'Inclua o DDD no seu WhatsApp (ex.: 11 99999-9999).'; erroEl.hidden = false; }
+          return;
+        }
+        if (!emailOk && digitos.length < 10) {
+          if (erroEl) { erroEl.textContent = 'Preencha seu WhatsApp com DDD ou seu melhor e-mail.'; erroEl.hidden = false; }
           return;
         }
         if (fixo === 'empresa' && (!processo || !equipe || !momento)) {
