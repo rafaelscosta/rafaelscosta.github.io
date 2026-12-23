@@ -35,7 +35,7 @@
 <h3><span>Cria a sua conta, se não tiver</span></h3>
 <p>O GitHub é o site onde fica guardada a cópia do seu projeto. É grátis.</p>
 <p>Se ainda não tem conta, cria em <button type="button" class="cod-copia" data-copiar="github.com/signup" aria-label="Copiar github.com/signup"><code>github.com/signup</code></button>.</p>
-<figure class="print"><img src="prints/passo-0-0-5e46d63b.jpg" alt="A página de criar conta do GitHub, com os campos de e-mail, senha e nome de usuário." loading="lazy"></figure></div></li>
+<figure class="print"><img src="prints/passo-0-0-7e8377bf.jpg" alt="A página de criar conta do GitHub, com os campos de e-mail, senha e nome de usuário." loading="lazy"></figure></div></li>
 <li class="etapa"><div>
 <h3><span>Cola este pedido no Claude Code</span></h3>
 <div class="copia pedido"><div><span>Claude Code</span><button type="button">Copiar</button></div><pre>Quero usar o GitHub por aqui, sem decorar comando.
@@ -54,7 +54,7 @@ Não me peça senha nem chave na conversa. No fim, me diga em português simples
 <p>Confirma nos botões verdes até aparecer que deu certo.</p>
 <p>Volta no Claude Code e escreve: autorizei.</p>
 <p class="certo">O Claude diz com qual conta você ficou conectado.</p>
-<figure class="print"><img src="prints/passo-0-2-dbb749c2.jpg" alt="a página do GitHub pedindo o código que o Claude mostrou" loading="lazy"></figure></div></li>
+<figure class="print"><img src="prints/passo-0-2-e5a3c408.jpg" alt="a página do GitHub pedindo o código que o Claude mostrou" loading="lazy"></figure></div></li>
 </ol>
 <div class="ajuda"><span class="rotulo">Travou aqui?</span>
 <details><summary>O código não apareceu</summary><div>
@@ -90,7 +90,7 @@ O projeto é: <span class="troque"><span class="tq-m">[</span>a página de venda
 No fim, me mande o endereço do repositório no GitHub.</pre></div>
 <p class="aviso">Senha ou chave que sobe pro GitHub fica guardada nas versões, mesmo se você apagar depois. Confere a lista antes de dar o ok.</p>
 <p class="certo">Abre o endereço que ele mandou. Aparece a lista de arquivos e, embaixo dela, o seu Readme.</p>
-<figure class="print"><img src="prints/passo-1-1-ed1c3263.jpg" alt="A página do repositório no GitHub, com a lista de arquivos e o Readme embaixo dela." loading="lazy"></figure></div></li>
+<figure class="print"><img src="prints/passo-1-1-4b7e82a2.jpg" alt="A página do repositório no GitHub, com a lista de arquivos e o Readme embaixo dela." loading="lazy"></figure></div></li>
 </ol>
 <div class="ajuda"><span class="rotulo">Travou aqui?</span>
 <details><summary>Deu erro de nome que já existe</summary><div>
@@ -113,7 +113,7 @@ O que eu mudei: <span class="troque"><span class="tq-m">[</span>troquei o preço
 
 No fim, me mostre os últimos 5 salvamentos, com a data e a nota de cada um.</pre></div>
 <p class="certo">No GitHub, a sua nota aparece em cima da lista de arquivos.</p>
-<figure class="print"><img src="prints/passo-2-0-74cb2ae1.jpg" alt="A página do repositório no GitHub, com a nota do último salvamento em cima da lista de arquivos." loading="lazy"></figure></div></li>
+<figure class="print"><img src="prints/passo-2-0-aed311e0.jpg" alt="A página do repositório no GitHub, com a nota do último salvamento em cima da lista de arquivos." loading="lazy"></figure></div></li>
 </ol>
 <div class="ajuda"><span class="rotulo">Travou aqui?</span>
 <details><summary>Quero voltar pra uma versão anterior</summary><div>
@@ -131,7 +131,7 @@ Nele, faça esta mudança: <span class="troque"><span class="tq-m">[</span>troqu
 
 Salve com um commit e faça o push desse branch pro GitHub. Não mexa no main, que é a versão principal. No fim, me diga em que branch eu estou.</pre></div>
 <p class="certo">No GitHub, em cima da lista de arquivos, o botão escrito main mostra também o seu rascunho.</p>
-<figure class="print"><img src="prints/passo-3-0-88b1e068.jpg" alt="a página do repositório com o botão main aberto, mostrando a lista de branches" loading="lazy"></figure></div></li>
+<figure class="print"><img src="prints/passo-3-0-8c598c3b.jpg" alt="a página do repositório com o botão main aberto, mostrando a lista de branches" loading="lazy"></figure></div></li>
 </ol>
 <div class="ajuda"><span class="rotulo">Travou aqui?</span>
 <details><summary>Quero desistir do rascunho</summary><div>
@@ -145,12 +145,12 @@ Salve com um commit e faça o push desse branch pro GitHub. Não mexa no main, q
 <h3><span>Abre o pull request</span></h3>
 <div class="copia pedido" data-troca><div><span>Claude Code</span><button type="button">Copiar</button></div><pre>Abra um pull request do branch <span class="troque"><span class="tq-m">[</span>teste-novo-titulo<span class="tq-m">]</span></span> pro main com gh pr create. Título e descrição em português: o que mudou e por quê. Me mande o endereço.</pre></div>
 <p class="certo">O endereço abre uma página no GitHub com as suas mudanças e um botão verde de merge.</p>
-<figure class="print"><img src="prints/passo-4-0-8630d00c.jpg" alt="A página do pull request, com as mudanças e o botão verde de merge." loading="lazy"></figure></div></li>
+<figure class="print"><img src="prints/passo-4-0-3bd8eb33.jpg" alt="A página do pull request, com as mudanças e o botão verde de merge." loading="lazy"></figure></div></li>
 <li class="etapa"><div>
 <h3><span>Confere e faz o merge</span></h3>
 <div class="copia pedido"><div><span>Claude Code</span><button type="button">Copiar</button></div><pre>Me explique em português simples o que esse pull request muda e espere o meu ok. Depois faça o merge com gh pr merge --merge --delete-branch e confirme que a mudança entrou no main.</pre></div>
 <p class="certo">Na página do pull request, aparece Merged (juntado), num selo roxo.</p>
-<figure class="print"><img src="prints/passo-4-1-0ce2f52e.jpg" alt="A página do pull request com o selo roxo Merged." loading="lazy"></figure></div></li>
+<figure class="print"><img src="prints/passo-4-1-61a4b87a.jpg" alt="A página do pull request com o selo roxo Merged." loading="lazy"></figure></div></li>
 </ol>
 <nav class="andar"><a class="botao" href="#passo-4">Voltar</a><a class="botao cheio" href="#passo-6">Feito, ir pro passo 6</a></nav></section>
 <section class="tela passo" id="passo-6"><header><span class="rotulo">Passo 6 de 7</span><h2 tabindex="-1">Baixa a versão nova com Pull</h2><p>Pull baixa a versão mais nova do GitHub pro seu computador. Serve quando algo mudou lá ou em outro computador.</p></header>
@@ -188,7 +188,7 @@ Dê uma star (um favorito) nele com gh api -X PUT /user/starred/DONO/NOME, usand
 <div class="copia pedido" data-troca><div><span>Claude Code</span><button type="button">Copiar</button></div><pre>Faça um fork (a minha cópia lá no GitHub) do projeto <span class="troque"><span class="tq-m">[</span>octocat/Spoon-Knife<span class="tq-m">]</span></span> com gh repo fork DONO/NOME --clone=false. Me mande o endereço do meu fork.</pre></div>
 <p class="certo">O projeto aparece na sua conta, com “forked from” (copiado de) embaixo do nome.</p>
 <p>Pra mexer no seu fork, pede um clone dele, igual à etapa de cima.</p>
-<figure class="print"><img src="prints/passo-6-2-3f6c6339.jpg" alt="A conta do usuário com o projeto copiado e a frase forked from embaixo do nome." loading="lazy"></figure></div></li>
+<figure class="print"><img src="prints/passo-6-2-a5f2f130.jpg" alt="A conta do usuário com o projeto copiado e a frase forked from embaixo do nome." loading="lazy"></figure></div></li>
 </ol>
 <nav class="andar"><a class="botao" href="#passo-6">Voltar</a><a class="botao cheio" href="#fim">Pronto!</a></nav></section>
 <section class="tela fim" id="fim"><h2 tabindex="-1">O GitHub sem <em>decorar comando</em></h2><p>Travou num termo? Volta no passo dele e cola o pedido.</p><p>Me conta no direct qual termo ainda confunde.</p>
