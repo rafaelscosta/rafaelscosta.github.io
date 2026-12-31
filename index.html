@@ -1,1 +1,206 @@
-<!doctype html><html lang="pt-BR"><meta charset="utf-8"><title>Sistema DELEGA</title><meta http-equiv="refresh" content="0;url=memoria/"><a href="memoria/">Memória infinita pro Claude</a></html>
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Materiais grátis do Rafael · Sistema DELEGA</title>
+<meta name="description" content="Digita a palavra do vídeo ou o assunto e abre o passo a passo.">
+<meta name="theme-color" content="#090908">
+<meta property="og:title" content="Materiais grátis do Rafael · Sistema DELEGA">
+<meta property="og:description" content="Digita a palavra do vídeo ou o assunto e abre o passo a passo.">
+<script>document.documentElement.classList.add('js')</script>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 42 42' fill='%23C79A3B'%3E%3Cpath d='M7 0H42V42H35V7H7Z'/%3E%3Cpath d='M29 14.5H8.6L3.8 19.8H13.8L16 22L1 37.7V41H7.2L20 27.8L22.5 29V38.8L29 33.2Z'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Semi+Condensed:wght@400;500;600&family=Bebas+Neue&family=JetBrains+Mono:wght@400;500;600&display=swap">
+<style>
+/* cores, fontes, topo e lista: os mesmos de base.css das páginas de recompensa */
+:root {
+  --preto: #090908; --carvao: #181612; --fita: #0D0C0A;
+  --latao: #C79A3B; --latao-claro: #E8C277; --marfim: #F8F2E7; --texto: #CFC6B5; --apagado: #A79D8A;
+  --filete: rgba(199,154,59,.25); --linha: rgba(248,242,231,.09);
+  --f-titulo: "Bebas Neue", Impact, sans-serif;
+  --f-texto: "Barlow Semi Condensed", "Barlow", system-ui, sans-serif;
+  --f-mono: "JetBrains Mono", ui-monospace, Menlo, Consolas, monospace;
+  color-scheme: dark;
+}
+* { box-sizing: border-box }
+[hidden] { display: none !important }
+html { -webkit-text-size-adjust: 100%; scroll-padding: 104px 0 24px }
+body { margin: 0; color: var(--texto); font: 400 18px/1.5 var(--f-texto); -webkit-font-smoothing: antialiased; font-variant-ligatures: none;
+  background: radial-gradient(circle, rgba(248,242,231,.07) 1px, transparent 1.2px) 0 0 / 28px 28px, var(--preto) }
+button { font: inherit; color: inherit; background: none; border: 0; padding: 0; cursor: pointer }
+b { color: var(--marfim); font-weight: 600 }
+:focus-visible { outline: 2px solid var(--latao-claro); outline-offset: 3px }
+h1, p, ul { margin: 0 }
+.folha { width: min(100% - 40px, 820px); margin-inline: auto }
+
+.topo { padding-top: env(safe-area-inset-top, 0px); background: var(--preto); border-bottom: 1px solid var(--linha) }
+.topo .folha { display: flex; align-items: center; justify-content: space-between; gap: 14px; height: 60px }
+.topo .nome { display: inline-flex; align-items: center; gap: 10px; color: var(--marfim); font: 400 25px/1 var(--f-titulo); letter-spacing: .13em; white-space: nowrap }
+.topo em, h1 em { font-style: normal; color: var(--latao-claro) }
+.topo svg { width: 20px; height: 20px }
+.topo a { display: inline-flex; align-items: center; min-height: 44px; font: 500 13px/1 var(--f-mono); color: var(--apagado); text-decoration: none }
+.topo a:hover { color: var(--latao-claro) }
+
+/* o app pago: uma faixa fora da lista, com outro fundo e o "App pago" escrito */
+.app-pago { display: block; color: var(--texto); background: var(--carvao); border-bottom: 1px solid var(--filete); text-decoration: none }
+.app-pago .folha { display: grid; grid-template-columns: minmax(0, 1fr) 20px; align-items: center; gap: 14px; min-height: 60px; padding: 9px 0; font-size: 17px; line-height: 1.25 }
+.app-pago svg { width: 20px; height: 20px; color: var(--latao) }
+.app-pago:hover b, .app-pago:hover svg { color: var(--latao-claro) }
+.app-pago:focus-visible { outline-offset: -3px }
+
+h1 { padding-top: 22px; color: var(--marfim); font: 400 clamp(44px, 9vw, 72px)/.95 var(--f-titulo); letter-spacing: .01em }
+
+.busca { display: none; position: sticky; top: 0; z-index: 5; background: var(--preto); border-bottom: 1px solid var(--filete) }
+.js .busca { display: block }
+.busca form { padding: 8px 0 12px }
+.busca label { display: block; padding-bottom: 6px; color: var(--texto); font-size: 17px; line-height: 1.3 }
+.campo { position: relative }
+.campo input { display: block; width: 100%; height: 52px; padding: 0 92px 0 14px; color: var(--marfim); background: var(--fita); border: 1px solid var(--latao); border-radius: 0; font: 400 20px/1.2 var(--f-texto); -webkit-appearance: none; appearance: none }
+.campo input::placeholder { color: var(--apagado); opacity: 1 }
+.campo input:focus { outline: 2px solid var(--latao-claro); outline-offset: 0 }
+.campo button { position: absolute; inset: 4px 4px 4px auto; padding: 2px 14px 0; color: var(--latao-claro); font: 400 18px/1 var(--f-titulo); letter-spacing: .08em; text-transform: uppercase }
+
+.conta { padding: 14px 0 10px; color: var(--apagado); font-size: 17px; line-height: 1.3 }
+.lista { padding: 0; list-style: none; border-top: 1px solid var(--filete) }
+.lista a { display: grid; grid-template-columns: minmax(0, 1fr) 20px; gap: 2px 14px; padding: 13px 0 15px; color: var(--texto); text-decoration: none; border-bottom: 1px solid var(--filete) }
+.lista a > * { grid-column: 1 }
+.lista a > svg { grid-area: 1 / 2 / span 3; align-self: center; width: 20px; height: 20px; color: var(--latao) }
+.palavra { color: var(--latao-claro); font: 500 14px/1.4 var(--f-mono) }
+.lista b { font-size: 21px; line-height: 1.22; text-wrap: balance }
+.lista small { font-size: 17px; line-height: 1.35 }
+.lista a:hover b, .lista a:hover > svg { color: var(--latao-claro) }
+.nada { display: grid; gap: 6px; justify-items: start; padding: 28px 0 }
+.nada b { font-size: 22px; line-height: 1.25; overflow-wrap: anywhere }
+.nada button { min-height: 48px; margin-top: 10px; padding: 2px 20px 0; color: var(--latao-claro); border: 1px solid rgba(199,154,59,.55); font: 400 20px/1 var(--f-titulo); letter-spacing: .08em; text-transform: uppercase }
+.nada button:hover { border-color: var(--latao-claro) }
+.nota { padding-top: 24px; color: var(--apagado); font-size: 17px; line-height: 1.4 }
+main { padding-bottom: 72px }
+@media (min-width: 700px) {
+  .lista a { grid-template-columns: 150px minmax(0, 1fr) 20px; gap: 2px 20px; padding: 16px 0 18px }
+  .lista a > * { grid-column: 2 }
+  .lista .palavra { grid-area: 1 / 1; padding-top: 4px }
+  .lista a > svg { grid-area: 1 / 3 / span 2 }
+  h1 { padding-top: 36px }
+}
+@media (max-width: 350px) { .topo a { display: none } }
+</style>
+</head>
+<body>
+<header class="topo"><div class="folha">
+<span class="nome"><svg viewBox="0 0 42 42" fill="#C79A3B" aria-hidden="true"><path d="M7 0H42V42H35V7H7Z"/><path d="M29 14.5H8.6L3.8 19.8H13.8L16 22L1 37.7V41H7.2L20 27.8L22.5 29V38.8L29 33.2Z"/></svg><span>SISTEMA <em>DELEGA</em></span></span>
+<a href="https://instagram.com/orafaelscosta">@orafaelscosta</a>
+</div></header>
+<!-- Praksis: produto pago, fora da lista de materiais grátis -->
+<a class="app-pago" href="https://praksis.sistemadelega.com.br"><span class="folha"><span><b>Praksis, o meu app pago.</b> Transforma os cursos que você já comprou em skills pra sua IA.</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></span></a>
+<main>
+<h1 class="folha">Materiais <em>grátis</em></h1>
+<div class="busca"><form class="folha" role="search">
+<label for="q">Digita a palavra do vídeo ou o assunto</label>
+<div class="campo"><input id="q" type="text" autocomplete="off" autocapitalize="none" autocorrect="off" spellcheck="false" enterkeyhint="search" placeholder="Ex.: memória"><button type="button" id="limpar" hidden>Limpar</button></div>
+</form></div>
+<div class="folha">
+<p class="conta" id="conta" role="status">Do mais novo pro mais antigo</p>
+<!-- Material novo entra no topo: copie um item da lista, troque o link, a palavra, o título, a frase e os termos da busca -->
+<ul class="lista" id="lista">
+<li data-palavras="PASTEL" data-busca="blender happy wan video animação bonecos"><a href="https://rafaelscosta.github.io/pastel/"><span class="palavra">PASTEL</span><b>Seus bonequinhos viram filme</b><small>Baixa uma cena 3D pronta, troca pela sua história e gera um filme com pessoas realistas.</small><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></a></li>
+<li data-palavras="CUPOM" data-busca="desconto compra chrome promoção economizar"><a href="https://rafaelscosta.github.io/cupom/"><span class="palavra">CUPOM</span><b>O Claude caça desconto pra você</b><small>Põe o Claude pra procurar cupom e cashback e testar os códigos no seu carrinho.</small><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></a></li>
+<li data-palavras="BONECO" data-busca="stick-scene stick scene video"><a href="https://rafaelscosta.github.io/boneco/"><span class="palavra">BONECO</span><b>Uma frase vira animação de bonequinho</b><small>Escreve o que quer explicar e recebe uma animação de bonequinho de palito.</small><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></a></li>
+<li data-palavras="CONECTAR" data-busca="mcp integração conexão apps"><a href="https://rafaelscosta.github.io/conectar/"><span class="palavra">CONECTAR</span><b>5 ferramentas pra conectar no Claude</b><small>Liga Composio, Firecrawl, Perplexity, TinyFish e PostHog no seu Claude Code.</small><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></a></li>
+<li data-palavras="SELFIE" data-busca="foto retrato headshot"><a href="https://rafaelscosta.github.io/selfie/"><span class="palavra">SELFIE</span><b>Sua selfie vira foto profissional</b><small>Manda uma selfie pro ChatGPT e cola o comando do estilo: LinkedIn, filme, palco ou terno.</small><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></a></li>
+<li data-palavras="DESIGN" data-busca="github frontend visual cores fontes"><a href="https://rafaelscosta.github.io/design/"><span class="palavra">DESIGN</span><b>Os 20 do seu estúdio de design</b><small>Ensina o Claude Code a desenhar e revisar o seu site com 20 repositórios grátis.</small><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></a></li>
+<li data-palavras="AULA" data-busca="watch curso podcast aula"><a href="https://rafaelscosta.github.io/estuda/"><span class="palavra">AULA</span><b>O Claude estuda o vídeo por você</b><small>Faz o Claude assistir a um vídeo do YouTube e guardar o método numa skill.</small><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></a></li>
+<li data-palavras="QUADRO" data-busca="whiteboard whiteboards quadro branco equipe organizar"><a href="https://rafaelscosta.github.io/quadro/"><span class="palavra">QUADRO</span><b>Sua bagunça vira um quadro</b><small>Despeja tudo solto e vê o Claude agrupar, desenhar e montar o plano.</small><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></a></li>
+<li data-palavras="WIDGET" data-busca="iphone android tela inicial"><a href="https://rafaelscosta.github.io/widget/"><span class="palavra">WIDGET</span><b>O seu widget na tela inicial</b><small>Descreve o que quer ver e põe na tela do celular: reunião, metas, vendas ou compras.</small><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></a></li>
+<li data-palavras="GITHUB" data-busca="commit push branch merge pull repositório readme"><a href="https://rafaelscosta.github.io/github/"><span class="palavra">GITHUB</span><b>O que falar pro Claude no GitHub</b><small>Entende os 11 termos do GitHub, com o pedido pronto de cada um.</small><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></a></li>
+<li data-palavras="PEDIDOS" data-busca="dot email agente relatório"><a href="https://rafaelscosta.github.io/dotmail/"><span class="palavra">PEDIDOS</span><b>Passa tarefa pro ChatGPT por e-mail</b><small>Cria o e-mail do dot, o agente do ChatGPT, e manda por lá horário, contrato e despesas.</small><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></a></li>
+<li data-palavras="VOZ" data-busca="video camera falar"><a href="https://rafaelscosta.github.io/voz/"><span class="palavra">VOZ</span><b>Para de digitar, mostra</b><small>Liga a câmera no modo de voz do ChatGPT e mostra o que você ia digitar.</small><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></a></li>
+<li data-palavras="CURTA" data-busca="animated shorts animação video skill"><a href="https://rafaelscosta.github.io/curta/"><span class="palavra">CURTA</span><b>Seu negócio num curta animado</b><small>Conta a história do seu negócio num curta de 55 a 70 segundos, sem gerador de vídeo.</small><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></a></li>
+<li data-palavras="QUADRINHO" data-busca="hq notebooklm google resumo"><a href="https://rafaelscosta.github.io/quadrinho/"><span class="palavra">QUADRINHO</span><b>Suas anotações viram quadrinho</b><small>Transforma as suas anotações em história em quadrinhos no Gemini Notebook.</small><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></a></li>
+<li data-palavras="DEMO" data-busca="harness google research"><a href="https://rafaelscosta.github.io/harness/"><span class="palavra">DEMO</span><b>Seu agente de IA melhorando sozinho</b><small>Vê uma demonstração grátis do agente que compara as tentativas e guarda o que ajudou.</small><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></a></li>
+<li data-palavras="IDEIA" data-busca="mirofish validar pesquisa negócio"><a href="https://rafaelscosta.github.io/ideia/"><span class="palavra">IDEIA</span><b>Testa sua ideia antes de gastar</b><small>Testa preço, produto ou campanha com clientes simulados por IA.</small><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></a></li>
+<li data-palavras="CERCA" data-busca="segurança permissão bloquear sandbox proteger"><a href="https://rafaelscosta.github.io/cerca/"><span class="palavra">CERCA</span><b>Uma cerca de verdade no Claude Code</b><small>Proíbe o Claude Code de mexer numa pasta, com um bloqueio de verdade.</small><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></a></li>
+<li data-palavras="MOLDE" data-busca="explore claude artifact modelo template"><a href="https://rafaelscosta.github.io/molde/"><span class="palavra">MOLDE</span><b>Parte de um molde, não do zero</b><small>Copia uma ferramenta pronta do Explore e adapta pro seu trabalho.</small><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></a></li>
+<li data-palavras="CHAVE" data-busca="opencode nvidia site api gratis"><a href="https://rafaelscosta.github.io/chave/"><span class="palavra">CHAVE</span><b>Testa 4 IAs criando site de graça</b><small>Usa uma chave grátis da NVIDIA pra comparar Kimi, GLM, MiniMax e Mistral.</small><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></a></li>
+<li data-palavras="SITE MOTION" data-busca="motion sites landing page animação design"><a href="https://rafaelscosta.github.io/motion-sites/"><span class="palavra">SITE ou MOTION</span><b>Site animado, sem cara de IA</b><small>Cria um site com movimento a partir de 16 designs grátis.</small><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></a></li>
+<li data-palavras="DRIVE" data-busca="google drive arquivos pastas arrumar"><a href="https://rafaelscosta.github.io/drive/"><span class="palavra">DRIVE</span><b>Seu Google Drive organizado</b><small>Organiza as pastas, os duplicados e os nomes confusos, e só muda o que você aprovar.</small><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></a></li>
+<li data-palavras="SITE" data-busca="firecrawl concorrência preços pesquisar ler"><a href="https://rafaelscosta.github.io/site/"><span class="palavra">SITE</span><b>O Claude lendo sites inteiros</b><small>Compara o site do concorrente com o seu e acompanha o que muda toda semana.</small><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></a></li>
+<li data-palavras="PLANO" data-busca="começar projetos configurar iniciante skills"><a href="https://rafaelscosta.github.io/plano/"><span class="palavra">PLANO</span><b>O Claude do seu jeito em um fim de semana</b><small>Deixa o Claude pronto pro seu trabalho em 5 passos: 2 no sábado e 3 no domingo.</small><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></a></li>
+<li data-palavras="GRAFO" data-busca="graphify tokens limite economizar mapa"><a href="https://rafaelscosta.github.io/grafo/"><span class="palavra">GRAFO</span><b>Faz o seu plano do Claude durar mais</b><small>Dá ao Claude um mapa do seu projeto, pra ele não reler tudo a cada pedido.</small><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></a></li>
+<li data-palavras="LIMITE" data-busca="chatgpt saldo economizar modelo"><a href="https://rafaelscosta.github.io/limite/"><span class="palavra">LIMITE</span><b>Faz o limite do ChatGPT render</b><small>Descobre o que mandar pro Instant e o que deixar pro modelo mais forte.</small><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></a></li>
+<li data-palavras="LISTA" data-busca="hallmark anatomy ecc impeccable ponytail matt pocock bughunter"><a href="https://rafaelscosta.github.io/skills/"><span class="palavra">LISTA</span><b>As 7 skills que mais cresceram</b><small>Escolhe entre 7 skills grátis, cada uma com a instalação e um pedido pra testar.</small><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></a></li>
+<li data-palavras="SEMANA" data-busca="instagram conteúdo reels posts agência"><a href="https://rafaelscosta.github.io/semana/"><span class="palavra">SEMANA</span><b>A sua semana pronta, sem agência</b><small>Monta o plano, os roteiros e as legendas da sua semana de Instagram com o Claude.</small><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></a></li>
+<li data-palavras="ARTEMIS" data-busca="google celular testar app"><a href="https://rafaelscosta.github.io/artemis/"><span class="palavra">ARTEMIS</span><b>A IA mexendo no seu Android</b><small>Deixa o Claude tocar, abrir aplicativos e preencher formulários no seu celular Android.</small><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></a></li>
+<li data-palavras="PLUGIN PLUGINS" data-busca="plugins extras vagas video firecrawl remotion indeed higgsfield emprego pedidos prontos"><a href="https://rafaelscosta.github.io/chatgpt/"><span class="palavra">PLUGIN</span><b>4 plugins pro seu ChatGPT</b><small>Conhece Firecrawl, Remotion, Indeed e Higgsfield, cada um com um pedido pronto.</small><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></a></li>
+<li data-palavras="CONSELHO" data-busca="marketing plugin vendas estratégia"><a href="https://rafaelscosta.github.io/conselho/"><span class="palavra">CONSELHO</span><b>12 lendas do marketing no seu conselho</b><small>Leva uma decisão pra 12 lendas do marketing e melhora a sua página e os seus preços.</small><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></a></li>
+<li data-palavras="VIRAL" data-busca="instagram reels roteiro padrão bombar"><a href="https://rafaelscosta.github.io/viral/"><span class="palavra">VIRAL</span><b>O padrão dos posts que bombam no seu nicho</b><small>Descobre o que se repete nos Reels do seu nicho e escreve o seu em cima disso.</small><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></a></li>
+<li data-palavras="SKILL" data-busca="find skills instalar"><a href="https://rafaelscosta.github.io/find-skills/"><span class="palavra">SKILL</span><b>O Claude acha as skills pra você</b><small>Conta no que você trabalha, e ele procura e instala as skills que você aprovar.</small><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></a></li>
+<li data-palavras="IPHONE" data-busca="phone harness celular teste"><a href="https://rafaelscosta.github.io/iphone/"><span class="palavra">IPHONE</span><b>O Claude testando seu app no iPhone</b><small>Faz o Claude usar o seu iPhone pelo Mac e testar o app como um cliente novo.</small><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></a></li>
+<li data-palavras="BLENDER" data-busca="3d arquitetura imobiliária maquete"><a href="https://rafaelscosta.github.io/blender/"><span class="palavra">BLENDER</span><b>Descreve e o Blender obedece</b><small>Monta um condomínio em 3D, um vídeo e um tour pro cliente com 94 skills grátis.</small><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></a></li>
+<li data-palavras="TOKENS" data-busca="freellmapi api gemini llama mistral gratis"><a href="https://rafaelscosta.github.io/tokens/"><span class="palavra">TOKENS</span><b>Suas IAs grátis num lugar só</b><small>Junta as cotas grátis de várias IAs e troca de modelo quando uma acaba.</small><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></a></li>
+<li data-palavras="BRIEFING" data-busca="skill delegar modelo"><a href="https://rafaelscosta.github.io/briefing-claro/"><span class="palavra">BRIEFING</span><b>Briefing claro antes de delegar</b><small>Transforma um pedido solto num briefing com objetivo, contexto, entregas e limites.</small><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></a></li>
+<li data-palavras="WIFI" data-busca="wi-fi wi fi internet roteador rede lenta"><a href="https://rafaelscosta.github.io/wifi/"><span class="palavra">WIFI</span><b>Descubra o que deixa seu Wi-Fi lento</b><small>Pede pro Claude achar canal cheio e aparelho estranho na rede, sem mudar nada sozinho.</small><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></a></li>
+<li data-palavras="MELHORAR" data-busca="histórico repetido sozinho automatizar"><a href="https://rafaelscosta.github.io/melhorar/"><span class="palavra">MELHORAR</span><b>O Claude lê seu histórico e melhora sozinho</b><small>Faz o Claude olhar os seus últimos 30 dias e propor skills pro que você repete.</small><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></a></li>
+<li data-palavras="APRENDER" data-busca="estudar chatgpt estudo comandos"><a href="https://rafaelscosta.github.io/aprender/"><span class="palavra">APRENDER</span><b>10 códigos pra aprender qualquer assunto</b><small>Copia um código, troca o assunto e muda o jeito do ChatGPT te ensinar.</small><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></a></li>
+<li data-palavras="BANANA" data-busca="nano banana 3 google imagem design arte"><a href="https://rafaelscosta.github.io/banana/"><span class="palavra">BANANA</span><b>5 novidades pra criar arte com a sua marca</b><small>Salva a sua marca no Gemini e cria peça, logo, banner e mascote com a cara dela.</small><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></a></li>
+<li data-palavras="APP" data-busca="aplicativo pomodoro criar programa"><a href="https://rafaelscosta.github.io/app/"><span class="palavra">APP</span><b>5 pedidos pra criar o seu app</b><small>Cola o pedido no Claude e monta um app: cronômetro, lembrete, vigia de limite e mais.</small><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></a></li>
+<li data-palavras="PLUGIN" data-busca="claude code recomendação plugins"><a href="https://rafaelscosta.github.io/plugin/"><span class="palavra">PLUGIN</span><b>Só as ferramentas que o seu projeto usa</b><small>Mostra o seu projeto ao plugin oficial da Anthropic e vê o que vale instalar.</small><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></a></li>
+<li data-palavras="BRECHA" data-busca="grim prompter segurança hacker falha"><a href="https://rafaelscosta.github.io/brecha/"><span class="palavra">BRECHA</span><b>Acha as brechas do seu app</b><small>Acha os riscos no código do seu app e fecha um por um.</small><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></a></li>
+<li data-palavras="ARQUIVO" data-busca="recomeço clear contexto limpar conversa"><a href="https://rafaelscosta.github.io/recomeco/"><span class="palavra">ARQUIVO</span><b>Recomeça sem repetir o erro</b><small>Guarda o que importa num arquivo, limpa a conversa e continua dali.</small><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></a></li>
+<li data-palavras="SEGURANÇA" data-busca="segurança cloudflare security audit skill hacker"><a href="https://rafaelscosta.github.io/seguranca/"><span class="palavra">SEGURANÇA</span><b>Um time de IA caçando falhas no seu app</b><small>Põe um agente pra achar a falha e outro pra tentar provar que ela não existe.</small><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></a></li>
+<li data-palavras="AGENTE" data-busca="reels conteúdo time equipe skills"><a href="https://rafaelscosta.github.io/instagram/"><span class="palavra">AGENTE</span><b>Um time de IA pro seu Instagram</b><small>Instala 13 skills grátis que escrevem, planejam e dão nota dentro do Claude.</small><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></a></li>
+<li data-palavras="NOTEBOOK" data-busca="notebooklm caderno lembrar memória infinita"><a href="https://rafaelscosta.github.io/memoria/"><span class="palavra">NOTEBOOK</span><b>Memória infinita pro Claude</b><small>Configura uma vez e para de explicar o mesmo projeto do zero.</small><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></a></li>
+</ul>
+<div class="nada" id="nada" hidden><b></b><p>Tenta outra palavra ou o nome da ferramenta.</p><button type="button">Ver todos</button></div>
+<p class="nota">O material é grátis. Algumas ferramentas pedem plano pago ou cobram pelo uso.</p>
+</div>
+</main>
+<script>
+(function () {
+  var q = document.getElementById('q'), lista = document.getElementById('lista'), conta = document.getElementById('conta');
+  var nada = document.getElementById('nada'), limpar = document.getElementById('limpar'), busca = document.querySelector('.busca');
+  // sem acento, sem pontuação; "wi-fi" vira "wi fi"
+  var simples = function (t) { return t.normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase().replace(/[^a-z0-9]+/g, ' ').trim(); };
+  var vazias = ' a o as os e de do da dos das em no na nos nas um uma pra pro para por com que meu minha seu sua ';
+  var itens = [].map.call(lista.children, function (li) {
+    var texto = [].map.call(li.querySelectorAll('.palavra, b, small'), function (x) { return x.textContent; }).join(' ');
+    return { li: li, palavras: simples(li.dataset.palavras).split(' '), texto: ' ' + simples(texto + ' ' + li.dataset.palavras + ' ' + li.dataset.busca) };
+  });
+  function filtrar() {
+    var pedido = simples(q.value);
+    var termos = pedido.split(' ').filter(function (t) { return t && vazias.indexOf(' ' + t + ' ') < 0; })
+      .map(function (t) { return t.length > 3 ? t.replace(/s$/, '') : t; });
+    var exatos = [], outros = [], fora = [];
+    itens.forEach(function (i) {
+      var serve = termos.every(function (t) { return i.texto.indexOf(' ' + t) >= 0; });
+      i.li.hidden = !serve;
+      (!serve ? fora : pedido && i.palavras.indexOf(pedido) >= 0 ? exatos : outros).push(i.li);
+    });
+    // a palavra exata do vídeo vem primeiro; sem busca, volta a ordem do mais novo
+    if (termos.length) lista.append.apply(lista, exatos.concat(outros, fora));
+    else lista.append.apply(lista, itens.map(function (i) { return i.li; }));
+    var n = exatos.length + outros.length;
+    conta.textContent = !termos.length ? n + ' materiais, do mais novo pro mais antigo' : !n ? 'Nenhum material encontrado' : n === 1 ? '1 material encontrado' : n + ' materiais encontrados';
+    limpar.hidden = !q.value;
+    lista.hidden = !n; conta.hidden = false; nada.hidden = !!n;
+    if (!n) nada.firstElementChild.textContent = 'Não achei nada com “' + q.value.trim() + '”';
+  }
+  function digitou() {
+    filtrar();
+    var inicio = busca.previousElementSibling.offsetTop + busca.previousElementSibling.offsetHeight;
+    if (window.scrollY > inicio) window.scrollTo(0, inicio);
+  }
+  function zerar() { q.value = ''; digitou(); q.focus(); }
+  q.addEventListener('input', digitou);
+  q.addEventListener('keydown', function (e) { if (e.key === 'Escape' && q.value) { e.preventDefault(); zerar(); } });
+  limpar.addEventListener('click', zerar);
+  nada.querySelector('button').addEventListener('click', zerar);
+  // Enter fecha o teclado do celular e deixa ver o resultado
+  q.form.addEventListener('submit', function (e) { e.preventDefault(); q.blur(); });
+  // quem volta de um material encontra a busca como deixou
+  window.addEventListener('pageshow', filtrar);
+  filtrar();
+})();
+</script>
+</body>
+</html>
